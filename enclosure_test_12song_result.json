@@ -1,0 +1,4789 @@
+{
+  "schema_version": "enclosure_test_v1",
+  "generated_at": "2026-02-14T14:51:09.367249+00:00",
+  "parameters": {
+    "alpha": 0.5,
+    "max_match_details": 5,
+    "fingerprint_version": "fp_v1",
+    "embedding_version": "emb_v2",
+    "dynamic_embedding_version": "dyn_v1",
+    "vibe_descriptor_version": "vibe_v1",
+    "target_sr": 22050,
+    "db_path": "enclosure_test_12song.db"
+  },
+  "query": {
+    "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Song A/Kendrick Lamar - Die Hard ft. Blxst & Amanda Reifer (Official Audio).mp3",
+    "file_name": "Kendrick Lamar - Die Hard ft. Blxst & Amanda Reifer (Official Audio).mp3",
+    "duration_sec": 239.096,
+    "n_segments": 238,
+    "n_non_silent_segments": 238,
+    "n_dynamic_embeddings": 238
+  },
+  "level1_metadata": {
+    "constellation_candidates": [
+      "01c5a75a-e9cf-4919-bf29-121842e4187a",
+      "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+      "5731f134-254e-4120-bce7-e1ce0e426b4d",
+      "a065ea05-b680-4631-9529-76c1c9ef3882",
+      "8732baad-119d-40af-b289-0571c8314c55",
+      "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+      "2c87e3cc-2925-451c-864c-b1d0fc93bedc",
+      "229a8b9c-68d2-412a-8bfa-290e119ef113",
+      "c48da44f-6b0c-4520-a384-598bd60fef95",
+      "1d696187-a439-4a17-bd66-9ea105dcd002",
+      "64ce0427-0730-4186-86ff-fe468ab3d109",
+      "ca012f83-84fa-4fca-961e-f36a3bf9f08a"
+    ],
+    "vibe_candidates": [
+      "64ce0427-0730-4186-86ff-fe468ab3d109",
+      "a065ea05-b680-4631-9529-76c1c9ef3882",
+      "2c87e3cc-2925-451c-864c-b1d0fc93bedc",
+      "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+      "01c5a75a-e9cf-4919-bf29-121842e4187a",
+      "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+      "229a8b9c-68d2-412a-8bfa-290e119ef113",
+      "5731f134-254e-4120-bce7-e1ce0e426b4d",
+      "ca012f83-84fa-4fca-961e-f36a3bf9f08a",
+      "1d696187-a439-4a17-bd66-9ea105dcd002",
+      "8732baad-119d-40af-b289-0571c8314c55",
+      "c48da44f-6b0c-4520-a384-598bd60fef95"
+    ],
+    "all_unique_candidates": [
+      "1d696187-a439-4a17-bd66-9ea105dcd002",
+      "64ce0427-0730-4186-86ff-fe468ab3d109",
+      "ca012f83-84fa-4fca-961e-f36a3bf9f08a",
+      "8732baad-119d-40af-b289-0571c8314c55",
+      "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+      "a065ea05-b680-4631-9529-76c1c9ef3882",
+      "229a8b9c-68d2-412a-8bfa-290e119ef113",
+      "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+      "5731f134-254e-4120-bce7-e1ce0e426b4d",
+      "01c5a75a-e9cf-4919-bf29-121842e4187a",
+      "c48da44f-6b0c-4520-a384-598bd60fef95",
+      "2c87e3cc-2925-451c-864c-b1d0fc93bedc"
+    ],
+    "n_constellation": 12,
+    "n_vibe": 12,
+    "n_unique": 12,
+    "total_hash_matches": 122070,
+    "candidates_missed_by_l1": []
+  },
+  "rankings": {
+    "by_static": [
+      {
+        "rank": 1,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Sakhi  Pachchadanamey song.mp3",
+        "file_name": "Sakhi  Pachchadanamey song.mp3",
+        "track_id": "01c5a75a-e9cf-4919-bf29-121842e4187a",
+        "static_score": 0.39448,
+        "dynamic_score": 0.320823,
+        "combined_score": 0.35575,
+        "static_breakdown_v1": {
+          "pitch": 0.776336,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.989793
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.776336,
+          "vocal": 0.812022,
+          "instrument": 0.989793,
+          "literal": 0.000496
+        },
+        "static_fallback_score": 0.76578,
+        "static_fallback_breakdown": {
+          "harmony": 0.88056,
+          "vocal": 0.805041,
+          "instrument": 0.955621,
+          "literal": 0.065779
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0608,
+        "n_structural_matches": 3,
+        "n_vibe_matches": 8,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 8.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 134.0,
+            "query_end_sec": 136.0,
+            "candidate_start_sec": 59.0,
+            "candidate_end_sec": 61.0,
+            "duration_sec": 2.0,
+            "offset_sec": -75.0,
+            "lane_id": -75,
+            "static_similarity": 0.742915,
+            "dynamic_similarity": 0.280365,
+            "combined_similarity": 0.456385,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 159.0,
+            "query_end_sec": 161.0,
+            "candidate_start_sec": 51.0,
+            "candidate_end_sec": 53.0,
+            "duration_sec": 2.0,
+            "offset_sec": -108.0,
+            "lane_id": -108,
+            "static_similarity": 0.745033,
+            "dynamic_similarity": 0.266633,
+            "combined_similarity": 0.445702,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 205.0,
+            "query_end_sec": 207.0,
+            "candidate_start_sec": 52.0,
+            "candidate_end_sec": 54.0,
+            "duration_sec": 2.0,
+            "offset_sec": -153.0,
+            "lane_id": -153,
+            "static_similarity": 0.743286,
+            "dynamic_similarity": 0.201177,
+            "combined_similarity": 0.386693,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 115.0,
+            "query_end_sec": 117.0,
+            "candidate_start_sec": 123.0,
+            "candidate_end_sec": 125.0,
+            "duration_sec": 2.0,
+            "offset_sec": 8.0,
+            "lane_id": 8,
+            "static_similarity": 0.701073,
+            "dynamic_similarity": 0.633716,
+            "combined_similarity": 0.666544,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 89.0,
+            "query_end_sec": 91.0,
+            "candidate_start_sec": 177.0,
+            "candidate_end_sec": 179.0,
+            "duration_sec": 2.0,
+            "offset_sec": 88.0,
+            "lane_id": 88,
+            "static_similarity": 0.666897,
+            "dynamic_similarity": 0.627837,
+            "combined_similarity": 0.647073,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 215.0,
+            "query_end_sec": 217.0,
+            "candidate_start_sec": 188.0,
+            "candidate_end_sec": 190.0,
+            "duration_sec": 2.0,
+            "offset_sec": -27.0,
+            "lane_id": -27,
+            "static_similarity": 0.687205,
+            "dynamic_similarity": 0.606214,
+            "combined_similarity": 0.64544,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 139.0,
+            "query_end_sec": 141.0,
+            "candidate_start_sec": 143.0,
+            "candidate_end_sec": 145.0,
+            "duration_sec": 2.0,
+            "offset_sec": 4.0,
+            "lane_id": 4,
+            "static_similarity": 0.685556,
+            "dynamic_similarity": 0.598838,
+            "combined_similarity": 0.640732,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 162.0,
+            "query_end_sec": 164.0,
+            "candidate_start_sec": 117.0,
+            "candidate_end_sec": 119.0,
+            "duration_sec": 2.0,
+            "offset_sec": -45.0,
+            "lane_id": -45,
+            "static_similarity": 0.680248,
+            "dynamic_similarity": 0.590125,
+            "combined_similarity": 0.633587,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Remember the Rain.mp3",
+        "file_name": "Remember the Rain.mp3",
+        "track_id": "5731f134-254e-4120-bce7-e1ce0e426b4d",
+        "static_score": 0.392341,
+        "dynamic_score": 0.317052,
+        "combined_score": 0.352694,
+        "static_breakdown_v1": {
+          "pitch": 0.745083,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.991122
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.745083,
+          "vocal": 0.810239,
+          "instrument": 0.991122,
+          "literal": 0.000294
+        },
+        "static_fallback_score": 0.673143,
+        "static_fallback_breakdown": {
+          "harmony": 0.693872,
+          "vocal": 0.785781,
+          "instrument": 0.947514,
+          "literal": 0.041034
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0786,
+        "n_structural_matches": 3,
+        "n_vibe_matches": 8,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 156.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 161.0,
+            "query_end_sec": 163.0,
+            "candidate_start_sec": 263.0,
+            "candidate_end_sec": 265.0,
+            "duration_sec": 2.0,
+            "offset_sec": 102.0,
+            "lane_id": 102,
+            "static_similarity": 0.726534,
+            "dynamic_similarity": 0.245826,
+            "combined_similarity": 0.422612,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 56.0,
+            "query_end_sec": 58.0,
+            "candidate_start_sec": 258.0,
+            "candidate_end_sec": 260.0,
+            "duration_sec": 2.0,
+            "offset_sec": 202.0,
+            "lane_id": 202,
+            "static_similarity": 0.727519,
+            "dynamic_similarity": 0.196926,
+            "combined_similarity": 0.378507,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 61.0,
+            "query_end_sec": 63.0,
+            "candidate_start_sec": 262.0,
+            "candidate_end_sec": 264.0,
+            "duration_sec": 2.0,
+            "offset_sec": 201.0,
+            "lane_id": 201,
+            "static_similarity": 0.728546,
+            "dynamic_similarity": 0.173012,
+            "combined_similarity": 0.355031,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 105.0,
+            "query_end_sec": 107.0,
+            "candidate_start_sec": 261.0,
+            "candidate_end_sec": 263.0,
+            "duration_sec": 2.0,
+            "offset_sec": 156.0,
+            "lane_id": 156,
+            "static_similarity": 0.685271,
+            "dynamic_similarity": 0.586096,
+            "combined_similarity": 0.633746,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 145.0,
+            "query_end_sec": 147.0,
+            "candidate_start_sec": 190.0,
+            "candidate_end_sec": 192.0,
+            "duration_sec": 2.0,
+            "offset_sec": 45.0,
+            "lane_id": 45,
+            "static_similarity": 0.648228,
+            "dynamic_similarity": 0.612111,
+            "combined_similarity": 0.629911,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 210.0,
+            "query_end_sec": 212.0,
+            "candidate_start_sec": 213.0,
+            "candidate_end_sec": 215.0,
+            "duration_sec": 2.0,
+            "offset_sec": 3.0,
+            "lane_id": 3,
+            "static_similarity": 0.656392,
+            "dynamic_similarity": 0.59851,
+            "combined_similarity": 0.626783,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 132.0,
+            "query_end_sec": 134.0,
+            "candidate_start_sec": 214.0,
+            "candidate_end_sec": 216.0,
+            "duration_sec": 2.0,
+            "offset_sec": 82.0,
+            "lane_id": 82,
+            "static_similarity": 0.651258,
+            "dynamic_similarity": 0.597315,
+            "combined_similarity": 0.623704,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 80.0,
+            "query_end_sec": 82.0,
+            "candidate_start_sec": 119.0,
+            "candidate_end_sec": 121.0,
+            "duration_sec": 2.0,
+            "offset_sec": 39.0,
+            "lane_id": 39,
+            "static_similarity": 0.671574,
+            "dynamic_similarity": 0.570185,
+            "combined_similarity": 0.618806,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+        "file_name": "Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+        "track_id": "ca012f83-84fa-4fca-961e-f36a3bf9f08a",
+        "static_score": 0.383365,
+        "dynamic_score": 0.302816,
+        "combined_score": 0.340719,
+        "static_breakdown_v1": {
+          "pitch": 0.724585,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.97886
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.724585,
+          "vocal": 0.78867,
+          "instrument": 0.97886,
+          "literal": 0.000222
+        },
+        "static_fallback_score": 0.74482,
+        "static_fallback_breakdown": {
+          "harmony": 0.859833,
+          "vocal": 0.778057,
+          "instrument": 0.951101,
+          "literal": 0.02274
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.1058,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": -53.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 141.0,
+            "candidate_end_sec": 143.0,
+            "duration_sec": 2.0,
+            "offset_sec": 0.0,
+            "lane_id": 0,
+            "static_similarity": 0.71864,
+            "dynamic_similarity": 0.32117,
+            "combined_similarity": 0.480422,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 193.0,
+            "query_end_sec": 195.0,
+            "candidate_start_sec": 140.0,
+            "candidate_end_sec": 142.0,
+            "duration_sec": 2.0,
+            "offset_sec": -53.0,
+            "lane_id": -53,
+            "static_similarity": 0.681287,
+            "dynamic_similarity": 0.591989,
+            "combined_similarity": 0.635071,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 153.0,
+            "query_end_sec": 155.0,
+            "candidate_start_sec": 144.0,
+            "candidate_end_sec": 146.0,
+            "duration_sec": 2.0,
+            "offset_sec": -9.0,
+            "lane_id": -9,
+            "static_similarity": 0.674336,
+            "dynamic_similarity": 0.594332,
+            "combined_similarity": 0.633071,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 121.0,
+            "candidate_end_sec": 123.0,
+            "duration_sec": 2.0,
+            "offset_sec": -20.0,
+            "lane_id": -20,
+            "static_similarity": 0.672854,
+            "dynamic_similarity": 0.544389,
+            "combined_similarity": 0.605223,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 222.0,
+            "query_end_sec": 224.0,
+            "candidate_start_sec": 7.0,
+            "candidate_end_sec": 9.0,
+            "duration_sec": 2.0,
+            "offset_sec": -215.0,
+            "lane_id": -215,
+            "static_similarity": 0.612595,
+            "dynamic_similarity": 0.592412,
+            "combined_similarity": 0.602419,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 3.0,
+            "query_end_sec": 5.0,
+            "candidate_start_sec": 114.0,
+            "candidate_end_sec": 116.0,
+            "duration_sec": 2.0,
+            "offset_sec": 111.0,
+            "lane_id": 111,
+            "static_similarity": 0.639556,
+            "dynamic_similarity": 0.561137,
+            "combined_similarity": 0.599065,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+        "file_name": "Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+        "track_id": "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+        "static_score": 0.379342,
+        "dynamic_score": 0.305414,
+        "combined_score": 0.340377,
+        "static_breakdown_v1": {
+          "pitch": 0.693662,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.986345
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.693662,
+          "vocal": 0.772038,
+          "instrument": 0.986345,
+          "literal": 0.000356
+        },
+        "static_fallback_score": 0.64964,
+        "static_fallback_breakdown": {
+          "harmony": 0.65423,
+          "vocal": 0.754272,
+          "instrument": 0.949162,
+          "literal": 0.032036
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.0997,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -10.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 90.0,
+            "query_end_sec": 92.0,
+            "candidate_start_sec": 85.0,
+            "candidate_end_sec": 87.0,
+            "duration_sec": 2.0,
+            "offset_sec": -5.0,
+            "lane_id": -5,
+            "static_similarity": 0.707226,
+            "dynamic_similarity": 0.185881,
+            "combined_similarity": 0.362574,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 94.0,
+            "query_end_sec": 96.0,
+            "candidate_start_sec": 84.0,
+            "candidate_end_sec": 86.0,
+            "duration_sec": 2.0,
+            "offset_sec": -10.0,
+            "lane_id": -10,
+            "static_similarity": 0.703907,
+            "dynamic_similarity": 0.150865,
+            "combined_similarity": 0.325875,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 66.0,
+            "query_end_sec": 68.0,
+            "candidate_start_sec": 8.0,
+            "candidate_end_sec": 10.0,
+            "duration_sec": 2.0,
+            "offset_sec": -58.0,
+            "lane_id": -58,
+            "static_similarity": 0.639445,
+            "dynamic_similarity": 0.639523,
+            "combined_similarity": 0.639484,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 203.0,
+            "query_end_sec": 205.0,
+            "candidate_start_sec": 26.0,
+            "candidate_end_sec": 28.0,
+            "duration_sec": 2.0,
+            "offset_sec": -177.0,
+            "lane_id": -177,
+            "static_similarity": 0.650167,
+            "dynamic_similarity": 0.57534,
+            "combined_similarity": 0.61161,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 164.0,
+            "query_end_sec": 166.0,
+            "candidate_start_sec": 91.0,
+            "candidate_end_sec": 93.0,
+            "duration_sec": 2.0,
+            "offset_sec": -73.0,
+            "lane_id": -73,
+            "static_similarity": 0.657816,
+            "dynamic_similarity": 0.555445,
+            "combined_similarity": 0.604467,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 122.0,
+            "query_end_sec": 124.0,
+            "candidate_start_sec": 12.0,
+            "candidate_end_sec": 14.0,
+            "duration_sec": 2.0,
+            "offset_sec": -110.0,
+            "lane_id": -110,
+            "static_similarity": 0.644144,
+            "dynamic_similarity": 0.56032,
+            "combined_similarity": 0.600772,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 199.0,
+            "query_end_sec": 201.0,
+            "candidate_start_sec": 168.0,
+            "candidate_end_sec": 170.0,
+            "duration_sec": 2.0,
+            "offset_sec": -31.0,
+            "lane_id": -31,
+            "static_similarity": 0.649415,
+            "dynamic_similarity": 0.550538,
+            "combined_similarity": 0.597936,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+        "file_name": "Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+        "track_id": "8732baad-119d-40af-b289-0571c8314c55",
+        "static_score": 0.378545,
+        "dynamic_score": 0.31698,
+        "combined_score": 0.346397,
+        "static_breakdown_v1": {
+          "pitch": 0.700467,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.989387
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.700467,
+          "vocal": 0.788429,
+          "instrument": 0.989387,
+          "literal": 0.000275
+        },
+        "static_fallback_score": 0.667538,
+        "static_fallback_breakdown": {
+          "harmony": 0.680485,
+          "vocal": 0.772881,
+          "instrument": 0.964236,
+          "literal": 0.028856
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.0643,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": -94.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 177.0,
+            "query_end_sec": 179.0,
+            "candidate_start_sec": 3.0,
+            "candidate_end_sec": 5.0,
+            "duration_sec": 2.0,
+            "offset_sec": -174.0,
+            "lane_id": -174,
+            "static_similarity": 0.711345,
+            "dynamic_similarity": 0.213376,
+            "combined_similarity": 0.389595,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 197.0,
+            "query_end_sec": 199.0,
+            "candidate_start_sec": 103.0,
+            "candidate_end_sec": 105.0,
+            "duration_sec": 2.0,
+            "offset_sec": -94.0,
+            "lane_id": -94,
+            "static_similarity": 0.666335,
+            "dynamic_similarity": 0.618139,
+            "combined_similarity": 0.641784,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 156.0,
+            "candidate_end_sec": 158.0,
+            "duration_sec": 2.0,
+            "offset_sec": -40.0,
+            "lane_id": -40,
+            "static_similarity": 0.663304,
+            "dynamic_similarity": 0.610959,
+            "combined_similarity": 0.636594,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 147.0,
+            "query_end_sec": 149.0,
+            "candidate_start_sec": 68.0,
+            "candidate_end_sec": 70.0,
+            "duration_sec": 2.0,
+            "offset_sec": -79.0,
+            "lane_id": -79,
+            "static_similarity": 0.65733,
+            "dynamic_similarity": 0.586098,
+            "combined_similarity": 0.620693,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 234.0,
+            "query_end_sec": 236.0,
+            "candidate_start_sec": 56.0,
+            "candidate_end_sec": 58.0,
+            "duration_sec": 2.0,
+            "offset_sec": -178.0,
+            "lane_id": -178,
+            "static_similarity": 0.637508,
+            "dynamic_similarity": 0.601058,
+            "combined_similarity": 0.619015,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 205.0,
+            "query_end_sec": 207.0,
+            "candidate_start_sec": 145.0,
+            "candidate_end_sec": 147.0,
+            "duration_sec": 2.0,
+            "offset_sec": -60.0,
+            "lane_id": -60,
+            "static_similarity": 0.634341,
+            "dynamic_similarity": 0.589462,
+            "combined_similarity": 0.61149,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+        "file_name": "Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+        "track_id": "229a8b9c-68d2-412a-8bfa-290e119ef113",
+        "static_score": 0.376771,
+        "dynamic_score": 0.308169,
+        "combined_score": 0.340748,
+        "static_breakdown_v1": {
+          "pitch": 0.690618,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.991871
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.690618,
+          "vocal": 0.750406,
+          "instrument": 0.991871,
+          "literal": 0.000292
+        },
+        "static_fallback_score": 0.666646,
+        "static_fallback_breakdown": {
+          "harmony": 0.683267,
+          "vocal": 0.740667,
+          "instrument": 0.974207,
+          "literal": 0.030162
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.0733,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": 117.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 177.0,
+            "query_end_sec": 179.0,
+            "candidate_start_sec": 182.0,
+            "candidate_end_sec": 184.0,
+            "duration_sec": 2.0,
+            "offset_sec": 5.0,
+            "lane_id": 5,
+            "static_similarity": 0.706279,
+            "dynamic_similarity": 0.334482,
+            "combined_similarity": 0.486043,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 52.0,
+            "query_end_sec": 54.0,
+            "candidate_start_sec": 169.0,
+            "candidate_end_sec": 171.0,
+            "duration_sec": 2.0,
+            "offset_sec": 117.0,
+            "lane_id": 117,
+            "static_similarity": 0.653207,
+            "dynamic_similarity": 0.6217,
+            "combined_similarity": 0.637259,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 55.0,
+            "query_end_sec": 57.0,
+            "candidate_start_sec": 28.0,
+            "candidate_end_sec": 30.0,
+            "duration_sec": 2.0,
+            "offset_sec": -27.0,
+            "lane_id": -27,
+            "static_similarity": 0.632492,
+            "dynamic_similarity": 0.628224,
+            "combined_similarity": 0.630355,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 154.0,
+            "query_end_sec": 156.0,
+            "candidate_start_sec": 92.0,
+            "candidate_end_sec": 94.0,
+            "duration_sec": 2.0,
+            "offset_sec": -62.0,
+            "lane_id": -62,
+            "static_similarity": 0.657906,
+            "dynamic_similarity": 0.553043,
+            "combined_similarity": 0.6032,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 174.0,
+            "candidate_end_sec": 176.0,
+            "duration_sec": 2.0,
+            "offset_sec": -22.0,
+            "lane_id": -22,
+            "static_similarity": 0.652781,
+            "dynamic_similarity": 0.557224,
+            "combined_similarity": 0.603113,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 117.0,
+            "query_end_sec": 119.0,
+            "candidate_start_sec": 114.0,
+            "candidate_end_sec": 116.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.651696,
+            "dynamic_similarity": 0.553181,
+            "combined_similarity": 0.600422,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+        "file_name": "Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+        "track_id": "c48da44f-6b0c-4520-a384-598bd60fef95",
+        "static_score": 0.366613,
+        "dynamic_score": 0.321996,
+        "combined_score": 0.343581,
+        "static_breakdown_v1": {
+          "pitch": 0.677848,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.994581
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.677848,
+          "vocal": 0.763193,
+          "instrument": 0.994581,
+          "literal": 0.000383
+        },
+        "static_fallback_score": 0.67764,
+        "static_fallback_breakdown": {
+          "harmony": 0.715953,
+          "vocal": 0.755557,
+          "instrument": 0.947774,
+          "literal": 0.034559
+        },
+        "total_matched_duration_sec": 11.0,
+        "query_coverage": 0.046,
+        "candidate_coverage": 0.0741,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 4,
+        "n_total_matches": 5,
+        "dominant_lane_offset_sec": -189.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 140.0,
+            "query_end_sec": 142.0,
+            "candidate_start_sec": 137.0,
+            "candidate_end_sec": 139.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.700977,
+            "dynamic_similarity": 0.281946,
+            "combined_similarity": 0.444564,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 199.0,
+            "query_end_sec": 202.0,
+            "candidate_start_sec": 10.0,
+            "candidate_end_sec": 13.0,
+            "duration_sec": 3.0,
+            "offset_sec": -189.0,
+            "lane_id": -189,
+            "static_similarity": 0.620706,
+            "dynamic_similarity": 0.699471,
+            "combined_similarity": 0.658697,
+            "constituent_matches": 2
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 39.0,
+            "candidate_end_sec": 41.0,
+            "duration_sec": 2.0,
+            "offset_sec": -86.0,
+            "lane_id": -86,
+            "static_similarity": 0.662333,
+            "dynamic_similarity": 0.590748,
+            "combined_similarity": 0.625517,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 139.0,
+            "query_end_sec": 141.0,
+            "candidate_start_sec": 59.0,
+            "candidate_end_sec": 61.0,
+            "duration_sec": 2.0,
+            "offset_sec": -80.0,
+            "lane_id": -80,
+            "static_similarity": 0.661348,
+            "dynamic_similarity": 0.561133,
+            "combined_similarity": 0.609183,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 4.0,
+            "candidate_end_sec": 6.0,
+            "duration_sec": 2.0,
+            "offset_sec": -192.0,
+            "lane_id": -192,
+            "static_similarity": 0.637413,
+            "dynamic_similarity": 0.569416,
+            "combined_similarity": 0.602456,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+        "track_id": "2c87e3cc-2925-451c-864c-b1d0fc93bedc",
+        "static_score": 0.36476,
+        "dynamic_score": 0.315519,
+        "combined_score": 0.339248,
+        "static_breakdown_v1": {
+          "pitch": 0.630909,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.994179
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.630909,
+          "vocal": 0.82875,
+          "instrument": 0.994179,
+          "literal": 0.000297
+        },
+        "static_fallback_score": 0.67005,
+        "static_fallback_breakdown": {
+          "harmony": 0.673763,
+          "vocal": 0.816403,
+          "instrument": 0.957985,
+          "literal": 0.032666
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.0809,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -8.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 94.0,
+            "query_end_sec": 96.0,
+            "candidate_start_sec": 214.0,
+            "candidate_end_sec": 216.0,
+            "duration_sec": 2.0,
+            "offset_sec": 120.0,
+            "lane_id": 120,
+            "static_similarity": 0.674282,
+            "dynamic_similarity": 0.295455,
+            "combined_similarity": 0.446341,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 111.0,
+            "query_end_sec": 113.0,
+            "candidate_start_sec": 203.0,
+            "candidate_end_sec": 205.0,
+            "duration_sec": 2.0,
+            "offset_sec": 92.0,
+            "lane_id": 92,
+            "static_similarity": 0.682608,
+            "dynamic_similarity": 0.221773,
+            "combined_similarity": 0.389081,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 22.0,
+            "query_end_sec": 24.0,
+            "candidate_start_sec": 14.0,
+            "candidate_end_sec": 16.0,
+            "duration_sec": 2.0,
+            "offset_sec": -8.0,
+            "lane_id": -8,
+            "static_similarity": 0.569251,
+            "dynamic_similarity": 0.666482,
+            "combined_similarity": 0.61595,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 209.0,
+            "query_end_sec": 211.0,
+            "candidate_start_sec": 15.0,
+            "candidate_end_sec": 17.0,
+            "duration_sec": 2.0,
+            "offset_sec": -194.0,
+            "lane_id": -194,
+            "static_similarity": 0.592741,
+            "dynamic_similarity": 0.633994,
+            "combined_similarity": 0.613021,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 127.0,
+            "query_end_sec": 129.0,
+            "candidate_start_sec": 87.0,
+            "candidate_end_sec": 89.0,
+            "duration_sec": 2.0,
+            "offset_sec": -40.0,
+            "lane_id": -40,
+            "static_similarity": 0.642857,
+            "dynamic_similarity": 0.572787,
+            "combined_similarity": 0.606812,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 118.0,
+            "query_end_sec": 120.0,
+            "candidate_start_sec": 156.0,
+            "candidate_end_sec": 158.0,
+            "duration_sec": 2.0,
+            "offset_sec": 38.0,
+            "lane_id": 38,
+            "static_similarity": 0.615141,
+            "dynamic_similarity": 0.561762,
+            "combined_similarity": 0.587846,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 194.0,
+            "query_end_sec": 196.0,
+            "candidate_start_sec": 191.0,
+            "candidate_end_sec": 193.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.619083,
+            "dynamic_similarity": 0.555695,
+            "combined_similarity": 0.586534,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+        "track_id": "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+        "static_score": 0.358318,
+        "dynamic_score": 0.310378,
+        "combined_score": 0.333488,
+        "static_breakdown_v1": {
+          "pitch": 0.624804,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.995599
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.624804,
+          "vocal": 0.781887,
+          "instrument": 0.995599,
+          "literal": 0.000319
+        },
+        "static_fallback_score": 0.692708,
+        "static_fallback_breakdown": {
+          "harmony": 0.718962,
+          "vocal": 0.775604,
+          "instrument": 0.982784,
+          "literal": 0.047588
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0644,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 9,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 233.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 105.0,
+            "query_end_sec": 107.0,
+            "candidate_start_sec": 303.0,
+            "candidate_end_sec": 305.0,
+            "duration_sec": 2.0,
+            "offset_sec": 198.0,
+            "lane_id": 198,
+            "static_similarity": 0.672679,
+            "dynamic_similarity": 0.46256,
+            "combined_similarity": 0.557812,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 168.0,
+            "query_end_sec": 170.0,
+            "candidate_start_sec": 266.0,
+            "candidate_end_sec": 268.0,
+            "duration_sec": 2.0,
+            "offset_sec": 98.0,
+            "lane_id": 98,
+            "static_similarity": 0.673814,
+            "dynamic_similarity": 0.242026,
+            "combined_similarity": 0.403832,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 97.0,
+            "query_end_sec": 99.0,
+            "candidate_start_sec": 330.0,
+            "candidate_end_sec": 332.0,
+            "duration_sec": 2.0,
+            "offset_sec": 233.0,
+            "lane_id": 233,
+            "static_similarity": 0.632698,
+            "dynamic_similarity": 0.581908,
+            "combined_similarity": 0.606772,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 179.0,
+            "query_end_sec": 181.0,
+            "candidate_start_sec": 98.0,
+            "candidate_end_sec": 100.0,
+            "duration_sec": 2.0,
+            "offset_sec": -81.0,
+            "lane_id": -81,
+            "static_similarity": 0.600772,
+            "dynamic_similarity": 0.611955,
+            "combined_similarity": 0.606337,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 153.0,
+            "query_end_sec": 155.0,
+            "candidate_start_sec": 219.0,
+            "candidate_end_sec": 221.0,
+            "duration_sec": 2.0,
+            "offset_sec": 66.0,
+            "lane_id": 66,
+            "static_similarity": 0.617708,
+            "dynamic_similarity": 0.579626,
+            "combined_similarity": 0.598364,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 95.0,
+            "query_end_sec": 97.0,
+            "candidate_start_sec": 74.0,
+            "candidate_end_sec": 76.0,
+            "duration_sec": 2.0,
+            "offset_sec": -21.0,
+            "lane_id": -21,
+            "static_similarity": 0.616976,
+            "dynamic_similarity": 0.578066,
+            "combined_similarity": 0.597204,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 121.0,
+            "query_end_sec": 123.0,
+            "candidate_start_sec": 64.0,
+            "candidate_end_sec": 66.0,
+            "duration_sec": 2.0,
+            "offset_sec": -57.0,
+            "lane_id": -57,
+            "static_similarity": 0.608642,
+            "dynamic_similarity": 0.583665,
+            "combined_similarity": 0.596022,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - luther (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - luther (Official Audio).mp3",
+        "track_id": "1d696187-a439-4a17-bd66-9ea105dcd002",
+        "static_score": 0.357422,
+        "dynamic_score": 0.327665,
+        "combined_score": 0.34222,
+        "static_breakdown_v1": {
+          "pitch": 0.604809,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.975361
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.604809,
+          "vocal": 0.854936,
+          "instrument": 0.975361,
+          "literal": 0.000333
+        },
+        "static_fallback_score": 0.622359,
+        "static_fallback_breakdown": {
+          "harmony": 0.541825,
+          "vocal": 0.884113,
+          "instrument": 0.962335,
+          "literal": 0.035579
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.1013,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": 33.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 93.0,
+            "query_end_sec": 95.0,
+            "candidate_start_sec": 154.0,
+            "candidate_end_sec": 156.0,
+            "duration_sec": 2.0,
+            "offset_sec": 61.0,
+            "lane_id": 61,
+            "static_similarity": 0.664624,
+            "dynamic_similarity": 0.211093,
+            "combined_similarity": 0.374563,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 137.0,
+            "candidate_end_sec": 139.0,
+            "duration_sec": 2.0,
+            "offset_sec": 12.0,
+            "lane_id": 12,
+            "static_similarity": 0.664967,
+            "dynamic_similarity": 0.180907,
+            "combined_similarity": 0.346839,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 126.0,
+            "query_end_sec": 128.0,
+            "candidate_start_sec": 159.0,
+            "candidate_end_sec": 161.0,
+            "duration_sec": 2.0,
+            "offset_sec": 33.0,
+            "lane_id": 33,
+            "static_similarity": 0.623931,
+            "dynamic_similarity": 0.659432,
+            "combined_similarity": 0.641436,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 203.0,
+            "query_end_sec": 205.0,
+            "candidate_start_sec": 9.0,
+            "candidate_end_sec": 11.0,
+            "duration_sec": 2.0,
+            "offset_sec": -194.0,
+            "lane_id": -194,
+            "static_similarity": 0.550847,
+            "dynamic_similarity": 0.679186,
+            "combined_similarity": 0.61166,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 182.0,
+            "query_end_sec": 184.0,
+            "candidate_start_sec": 101.0,
+            "candidate_end_sec": 103.0,
+            "duration_sec": 2.0,
+            "offset_sec": -81.0,
+            "lane_id": -81,
+            "static_similarity": 0.626301,
+            "dynamic_similarity": 0.590661,
+            "combined_similarity": 0.60822,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 61.0,
+            "candidate_end_sec": 63.0,
+            "duration_sec": 2.0,
+            "offset_sec": -64.0,
+            "lane_id": -64,
+            "static_similarity": 0.604793,
+            "dynamic_similarity": 0.587963,
+            "combined_similarity": 0.596318,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 228.0,
+            "query_end_sec": 230.0,
+            "candidate_start_sec": 48.0,
+            "candidate_end_sec": 50.0,
+            "duration_sec": 2.0,
+            "offset_sec": -180.0,
+            "lane_id": -180,
+            "static_similarity": 0.606922,
+            "dynamic_similarity": 0.581736,
+            "combined_similarity": 0.594195,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+        "file_name": "Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+        "track_id": "64ce0427-0730-4186-86ff-fe468ab3d109",
+        "static_score": 0.356254,
+        "dynamic_score": 0.350593,
+        "combined_score": 0.353412,
+        "static_breakdown_v1": {
+          "pitch": 0.633689,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.982036
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.633689,
+          "vocal": 0.739813,
+          "instrument": 0.982036,
+          "literal": 0.000196
+        },
+        "static_fallback_score": 0.611586,
+        "static_fallback_breakdown": {
+          "harmony": 0.557044,
+          "vocal": 0.737448,
+          "instrument": 0.987541,
+          "literal": 0.022759
+        },
+        "total_matched_duration_sec": 12.0,
+        "query_coverage": 0.0502,
+        "candidate_coverage": 0.0507,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 5,
+        "n_total_matches": 6,
+        "dominant_lane_offset_sec": 95.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 79.0,
+            "query_end_sec": 81.0,
+            "candidate_start_sec": 1.0,
+            "candidate_end_sec": 3.0,
+            "duration_sec": 2.0,
+            "offset_sec": -78.0,
+            "lane_id": -78,
+            "static_similarity": 0.678457,
+            "dynamic_similarity": 0.23649,
+            "combined_similarity": 0.40056,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 131.0,
+            "query_end_sec": 133.0,
+            "candidate_start_sec": 226.0,
+            "candidate_end_sec": 228.0,
+            "duration_sec": 2.0,
+            "offset_sec": 95.0,
+            "lane_id": 95,
+            "static_similarity": 0.637431,
+            "dynamic_similarity": 0.681506,
+            "combined_similarity": 0.6591,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 110.0,
+            "query_end_sec": 112.0,
+            "candidate_start_sec": 227.0,
+            "candidate_end_sec": 229.0,
+            "duration_sec": 2.0,
+            "offset_sec": 117.0,
+            "lane_id": 117,
+            "static_similarity": 0.626071,
+            "dynamic_similarity": 0.681193,
+            "combined_similarity": 0.653051,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 128.0,
+            "query_end_sec": 130.0,
+            "candidate_start_sec": 209.0,
+            "candidate_end_sec": 211.0,
+            "duration_sec": 2.0,
+            "offset_sec": 81.0,
+            "lane_id": 81,
+            "static_similarity": 0.622152,
+            "dynamic_similarity": 0.655353,
+            "combined_similarity": 0.638537,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 146.0,
+            "query_end_sec": 148.0,
+            "candidate_start_sec": 208.0,
+            "candidate_end_sec": 210.0,
+            "duration_sec": 2.0,
+            "offset_sec": 62.0,
+            "lane_id": 62,
+            "static_similarity": 0.602402,
+            "dynamic_similarity": 0.663984,
+            "combined_similarity": 0.632444,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 4.0,
+            "query_end_sec": 6.0,
+            "candidate_start_sec": 49.0,
+            "candidate_end_sec": 51.0,
+            "duration_sec": 2.0,
+            "offset_sec": 45.0,
+            "lane_id": 45,
+            "static_similarity": 0.605824,
+            "dynamic_similarity": 0.656341,
+            "combined_similarity": 0.630577,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/u.mp3",
+        "file_name": "u.mp3",
+        "track_id": "a065ea05-b680-4631-9529-76c1c9ef3882",
+        "static_score": 0.0,
+        "dynamic_score": 0.303932,
+        "combined_score": 0.0,
+        "static_breakdown_v1": {
+          "pitch": 0.0,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.0
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.0,
+          "vocal": 0.0,
+          "instrument": 0.0,
+          "literal": 0.0
+        },
+        "static_fallback_score": 0.672578,
+        "static_fallback_breakdown": {
+          "harmony": 0.697022,
+          "vocal": 0.747479,
+          "instrument": 0.963711,
+          "literal": 0.03912
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.067,
+        "n_structural_matches": 0,
+        "n_vibe_matches": 9,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -83.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 58.0,
+            "candidate_end_sec": 60.0,
+            "duration_sec": 2.0,
+            "offset_sec": -83.0,
+            "lane_id": -83,
+            "static_similarity": 0.718997,
+            "dynamic_similarity": 0.589058,
+            "combined_similarity": 0.650792,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 179.0,
+            "query_end_sec": 181.0,
+            "candidate_start_sec": 216.0,
+            "candidate_end_sec": 218.0,
+            "duration_sec": 2.0,
+            "offset_sec": 37.0,
+            "lane_id": 37,
+            "static_similarity": 0.689232,
+            "dynamic_similarity": 0.572755,
+            "combined_similarity": 0.6283,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 136.0,
+            "query_end_sec": 138.0,
+            "candidate_start_sec": 204.0,
+            "candidate_end_sec": 206.0,
+            "duration_sec": 2.0,
+            "offset_sec": 68.0,
+            "lane_id": 68,
+            "static_similarity": 0.690169,
+            "dynamic_similarity": 0.570835,
+            "combined_similarity": 0.627672,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 143.0,
+            "query_end_sec": 145.0,
+            "candidate_start_sec": 225.0,
+            "candidate_end_sec": 227.0,
+            "duration_sec": 2.0,
+            "offset_sec": 82.0,
+            "lane_id": 82,
+            "static_similarity": 0.690262,
+            "dynamic_similarity": 0.558308,
+            "combined_similarity": 0.620789,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 237.0,
+            "query_end_sec": 239.0,
+            "candidate_start_sec": 265.0,
+            "candidate_end_sec": 267.0,
+            "duration_sec": 2.0,
+            "offset_sec": 28.0,
+            "lane_id": 28,
+            "static_similarity": 0.596158,
+            "dynamic_similarity": 0.634108,
+            "combined_similarity": 0.61484,
+            "constituent_matches": 1
+          }
+        ]
+      }
+    ],
+    "by_dynamic": [
+      {
+        "rank": 1,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+        "file_name": "Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+        "track_id": "64ce0427-0730-4186-86ff-fe468ab3d109",
+        "static_score": 0.356254,
+        "dynamic_score": 0.350593,
+        "combined_score": 0.353412,
+        "static_breakdown_v1": {
+          "pitch": 0.633689,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.982036
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.633689,
+          "vocal": 0.739813,
+          "instrument": 0.982036,
+          "literal": 0.000196
+        },
+        "static_fallback_score": 0.611586,
+        "static_fallback_breakdown": {
+          "harmony": 0.557044,
+          "vocal": 0.737448,
+          "instrument": 0.987541,
+          "literal": 0.022759
+        },
+        "total_matched_duration_sec": 12.0,
+        "query_coverage": 0.0502,
+        "candidate_coverage": 0.0507,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 5,
+        "n_total_matches": 6,
+        "dominant_lane_offset_sec": 95.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 79.0,
+            "query_end_sec": 81.0,
+            "candidate_start_sec": 1.0,
+            "candidate_end_sec": 3.0,
+            "duration_sec": 2.0,
+            "offset_sec": -78.0,
+            "lane_id": -78,
+            "static_similarity": 0.678457,
+            "dynamic_similarity": 0.23649,
+            "combined_similarity": 0.40056,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 131.0,
+            "query_end_sec": 133.0,
+            "candidate_start_sec": 226.0,
+            "candidate_end_sec": 228.0,
+            "duration_sec": 2.0,
+            "offset_sec": 95.0,
+            "lane_id": 95,
+            "static_similarity": 0.637431,
+            "dynamic_similarity": 0.681506,
+            "combined_similarity": 0.6591,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 110.0,
+            "query_end_sec": 112.0,
+            "candidate_start_sec": 227.0,
+            "candidate_end_sec": 229.0,
+            "duration_sec": 2.0,
+            "offset_sec": 117.0,
+            "lane_id": 117,
+            "static_similarity": 0.626071,
+            "dynamic_similarity": 0.681193,
+            "combined_similarity": 0.653051,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 128.0,
+            "query_end_sec": 130.0,
+            "candidate_start_sec": 209.0,
+            "candidate_end_sec": 211.0,
+            "duration_sec": 2.0,
+            "offset_sec": 81.0,
+            "lane_id": 81,
+            "static_similarity": 0.622152,
+            "dynamic_similarity": 0.655353,
+            "combined_similarity": 0.638537,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 146.0,
+            "query_end_sec": 148.0,
+            "candidate_start_sec": 208.0,
+            "candidate_end_sec": 210.0,
+            "duration_sec": 2.0,
+            "offset_sec": 62.0,
+            "lane_id": 62,
+            "static_similarity": 0.602402,
+            "dynamic_similarity": 0.663984,
+            "combined_similarity": 0.632444,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 4.0,
+            "query_end_sec": 6.0,
+            "candidate_start_sec": 49.0,
+            "candidate_end_sec": 51.0,
+            "duration_sec": 2.0,
+            "offset_sec": 45.0,
+            "lane_id": 45,
+            "static_similarity": 0.605824,
+            "dynamic_similarity": 0.656341,
+            "combined_similarity": 0.630577,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - luther (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - luther (Official Audio).mp3",
+        "track_id": "1d696187-a439-4a17-bd66-9ea105dcd002",
+        "static_score": 0.357422,
+        "dynamic_score": 0.327665,
+        "combined_score": 0.34222,
+        "static_breakdown_v1": {
+          "pitch": 0.604809,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.975361
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.604809,
+          "vocal": 0.854936,
+          "instrument": 0.975361,
+          "literal": 0.000333
+        },
+        "static_fallback_score": 0.622359,
+        "static_fallback_breakdown": {
+          "harmony": 0.541825,
+          "vocal": 0.884113,
+          "instrument": 0.962335,
+          "literal": 0.035579
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.1013,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": 33.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 93.0,
+            "query_end_sec": 95.0,
+            "candidate_start_sec": 154.0,
+            "candidate_end_sec": 156.0,
+            "duration_sec": 2.0,
+            "offset_sec": 61.0,
+            "lane_id": 61,
+            "static_similarity": 0.664624,
+            "dynamic_similarity": 0.211093,
+            "combined_similarity": 0.374563,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 137.0,
+            "candidate_end_sec": 139.0,
+            "duration_sec": 2.0,
+            "offset_sec": 12.0,
+            "lane_id": 12,
+            "static_similarity": 0.664967,
+            "dynamic_similarity": 0.180907,
+            "combined_similarity": 0.346839,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 126.0,
+            "query_end_sec": 128.0,
+            "candidate_start_sec": 159.0,
+            "candidate_end_sec": 161.0,
+            "duration_sec": 2.0,
+            "offset_sec": 33.0,
+            "lane_id": 33,
+            "static_similarity": 0.623931,
+            "dynamic_similarity": 0.659432,
+            "combined_similarity": 0.641436,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 203.0,
+            "query_end_sec": 205.0,
+            "candidate_start_sec": 9.0,
+            "candidate_end_sec": 11.0,
+            "duration_sec": 2.0,
+            "offset_sec": -194.0,
+            "lane_id": -194,
+            "static_similarity": 0.550847,
+            "dynamic_similarity": 0.679186,
+            "combined_similarity": 0.61166,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 182.0,
+            "query_end_sec": 184.0,
+            "candidate_start_sec": 101.0,
+            "candidate_end_sec": 103.0,
+            "duration_sec": 2.0,
+            "offset_sec": -81.0,
+            "lane_id": -81,
+            "static_similarity": 0.626301,
+            "dynamic_similarity": 0.590661,
+            "combined_similarity": 0.60822,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 61.0,
+            "candidate_end_sec": 63.0,
+            "duration_sec": 2.0,
+            "offset_sec": -64.0,
+            "lane_id": -64,
+            "static_similarity": 0.604793,
+            "dynamic_similarity": 0.587963,
+            "combined_similarity": 0.596318,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 228.0,
+            "query_end_sec": 230.0,
+            "candidate_start_sec": 48.0,
+            "candidate_end_sec": 50.0,
+            "duration_sec": 2.0,
+            "offset_sec": -180.0,
+            "lane_id": -180,
+            "static_similarity": 0.606922,
+            "dynamic_similarity": 0.581736,
+            "combined_similarity": 0.594195,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+        "file_name": "Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+        "track_id": "c48da44f-6b0c-4520-a384-598bd60fef95",
+        "static_score": 0.366613,
+        "dynamic_score": 0.321996,
+        "combined_score": 0.343581,
+        "static_breakdown_v1": {
+          "pitch": 0.677848,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.994581
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.677848,
+          "vocal": 0.763193,
+          "instrument": 0.994581,
+          "literal": 0.000383
+        },
+        "static_fallback_score": 0.67764,
+        "static_fallback_breakdown": {
+          "harmony": 0.715953,
+          "vocal": 0.755557,
+          "instrument": 0.947774,
+          "literal": 0.034559
+        },
+        "total_matched_duration_sec": 11.0,
+        "query_coverage": 0.046,
+        "candidate_coverage": 0.0741,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 4,
+        "n_total_matches": 5,
+        "dominant_lane_offset_sec": -189.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 140.0,
+            "query_end_sec": 142.0,
+            "candidate_start_sec": 137.0,
+            "candidate_end_sec": 139.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.700977,
+            "dynamic_similarity": 0.281946,
+            "combined_similarity": 0.444564,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 199.0,
+            "query_end_sec": 202.0,
+            "candidate_start_sec": 10.0,
+            "candidate_end_sec": 13.0,
+            "duration_sec": 3.0,
+            "offset_sec": -189.0,
+            "lane_id": -189,
+            "static_similarity": 0.620706,
+            "dynamic_similarity": 0.699471,
+            "combined_similarity": 0.658697,
+            "constituent_matches": 2
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 39.0,
+            "candidate_end_sec": 41.0,
+            "duration_sec": 2.0,
+            "offset_sec": -86.0,
+            "lane_id": -86,
+            "static_similarity": 0.662333,
+            "dynamic_similarity": 0.590748,
+            "combined_similarity": 0.625517,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 139.0,
+            "query_end_sec": 141.0,
+            "candidate_start_sec": 59.0,
+            "candidate_end_sec": 61.0,
+            "duration_sec": 2.0,
+            "offset_sec": -80.0,
+            "lane_id": -80,
+            "static_similarity": 0.661348,
+            "dynamic_similarity": 0.561133,
+            "combined_similarity": 0.609183,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 4.0,
+            "candidate_end_sec": 6.0,
+            "duration_sec": 2.0,
+            "offset_sec": -192.0,
+            "lane_id": -192,
+            "static_similarity": 0.637413,
+            "dynamic_similarity": 0.569416,
+            "combined_similarity": 0.602456,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Sakhi  Pachchadanamey song.mp3",
+        "file_name": "Sakhi  Pachchadanamey song.mp3",
+        "track_id": "01c5a75a-e9cf-4919-bf29-121842e4187a",
+        "static_score": 0.39448,
+        "dynamic_score": 0.320823,
+        "combined_score": 0.35575,
+        "static_breakdown_v1": {
+          "pitch": 0.776336,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.989793
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.776336,
+          "vocal": 0.812022,
+          "instrument": 0.989793,
+          "literal": 0.000496
+        },
+        "static_fallback_score": 0.76578,
+        "static_fallback_breakdown": {
+          "harmony": 0.88056,
+          "vocal": 0.805041,
+          "instrument": 0.955621,
+          "literal": 0.065779
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0608,
+        "n_structural_matches": 3,
+        "n_vibe_matches": 8,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 8.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 134.0,
+            "query_end_sec": 136.0,
+            "candidate_start_sec": 59.0,
+            "candidate_end_sec": 61.0,
+            "duration_sec": 2.0,
+            "offset_sec": -75.0,
+            "lane_id": -75,
+            "static_similarity": 0.742915,
+            "dynamic_similarity": 0.280365,
+            "combined_similarity": 0.456385,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 159.0,
+            "query_end_sec": 161.0,
+            "candidate_start_sec": 51.0,
+            "candidate_end_sec": 53.0,
+            "duration_sec": 2.0,
+            "offset_sec": -108.0,
+            "lane_id": -108,
+            "static_similarity": 0.745033,
+            "dynamic_similarity": 0.266633,
+            "combined_similarity": 0.445702,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 205.0,
+            "query_end_sec": 207.0,
+            "candidate_start_sec": 52.0,
+            "candidate_end_sec": 54.0,
+            "duration_sec": 2.0,
+            "offset_sec": -153.0,
+            "lane_id": -153,
+            "static_similarity": 0.743286,
+            "dynamic_similarity": 0.201177,
+            "combined_similarity": 0.386693,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 115.0,
+            "query_end_sec": 117.0,
+            "candidate_start_sec": 123.0,
+            "candidate_end_sec": 125.0,
+            "duration_sec": 2.0,
+            "offset_sec": 8.0,
+            "lane_id": 8,
+            "static_similarity": 0.701073,
+            "dynamic_similarity": 0.633716,
+            "combined_similarity": 0.666544,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 89.0,
+            "query_end_sec": 91.0,
+            "candidate_start_sec": 177.0,
+            "candidate_end_sec": 179.0,
+            "duration_sec": 2.0,
+            "offset_sec": 88.0,
+            "lane_id": 88,
+            "static_similarity": 0.666897,
+            "dynamic_similarity": 0.627837,
+            "combined_similarity": 0.647073,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 215.0,
+            "query_end_sec": 217.0,
+            "candidate_start_sec": 188.0,
+            "candidate_end_sec": 190.0,
+            "duration_sec": 2.0,
+            "offset_sec": -27.0,
+            "lane_id": -27,
+            "static_similarity": 0.687205,
+            "dynamic_similarity": 0.606214,
+            "combined_similarity": 0.64544,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 139.0,
+            "query_end_sec": 141.0,
+            "candidate_start_sec": 143.0,
+            "candidate_end_sec": 145.0,
+            "duration_sec": 2.0,
+            "offset_sec": 4.0,
+            "lane_id": 4,
+            "static_similarity": 0.685556,
+            "dynamic_similarity": 0.598838,
+            "combined_similarity": 0.640732,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 162.0,
+            "query_end_sec": 164.0,
+            "candidate_start_sec": 117.0,
+            "candidate_end_sec": 119.0,
+            "duration_sec": 2.0,
+            "offset_sec": -45.0,
+            "lane_id": -45,
+            "static_similarity": 0.680248,
+            "dynamic_similarity": 0.590125,
+            "combined_similarity": 0.633587,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Remember the Rain.mp3",
+        "file_name": "Remember the Rain.mp3",
+        "track_id": "5731f134-254e-4120-bce7-e1ce0e426b4d",
+        "static_score": 0.392341,
+        "dynamic_score": 0.317052,
+        "combined_score": 0.352694,
+        "static_breakdown_v1": {
+          "pitch": 0.745083,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.991122
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.745083,
+          "vocal": 0.810239,
+          "instrument": 0.991122,
+          "literal": 0.000294
+        },
+        "static_fallback_score": 0.673143,
+        "static_fallback_breakdown": {
+          "harmony": 0.693872,
+          "vocal": 0.785781,
+          "instrument": 0.947514,
+          "literal": 0.041034
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0786,
+        "n_structural_matches": 3,
+        "n_vibe_matches": 8,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 156.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 161.0,
+            "query_end_sec": 163.0,
+            "candidate_start_sec": 263.0,
+            "candidate_end_sec": 265.0,
+            "duration_sec": 2.0,
+            "offset_sec": 102.0,
+            "lane_id": 102,
+            "static_similarity": 0.726534,
+            "dynamic_similarity": 0.245826,
+            "combined_similarity": 0.422612,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 56.0,
+            "query_end_sec": 58.0,
+            "candidate_start_sec": 258.0,
+            "candidate_end_sec": 260.0,
+            "duration_sec": 2.0,
+            "offset_sec": 202.0,
+            "lane_id": 202,
+            "static_similarity": 0.727519,
+            "dynamic_similarity": 0.196926,
+            "combined_similarity": 0.378507,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 61.0,
+            "query_end_sec": 63.0,
+            "candidate_start_sec": 262.0,
+            "candidate_end_sec": 264.0,
+            "duration_sec": 2.0,
+            "offset_sec": 201.0,
+            "lane_id": 201,
+            "static_similarity": 0.728546,
+            "dynamic_similarity": 0.173012,
+            "combined_similarity": 0.355031,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 105.0,
+            "query_end_sec": 107.0,
+            "candidate_start_sec": 261.0,
+            "candidate_end_sec": 263.0,
+            "duration_sec": 2.0,
+            "offset_sec": 156.0,
+            "lane_id": 156,
+            "static_similarity": 0.685271,
+            "dynamic_similarity": 0.586096,
+            "combined_similarity": 0.633746,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 145.0,
+            "query_end_sec": 147.0,
+            "candidate_start_sec": 190.0,
+            "candidate_end_sec": 192.0,
+            "duration_sec": 2.0,
+            "offset_sec": 45.0,
+            "lane_id": 45,
+            "static_similarity": 0.648228,
+            "dynamic_similarity": 0.612111,
+            "combined_similarity": 0.629911,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 210.0,
+            "query_end_sec": 212.0,
+            "candidate_start_sec": 213.0,
+            "candidate_end_sec": 215.0,
+            "duration_sec": 2.0,
+            "offset_sec": 3.0,
+            "lane_id": 3,
+            "static_similarity": 0.656392,
+            "dynamic_similarity": 0.59851,
+            "combined_similarity": 0.626783,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 132.0,
+            "query_end_sec": 134.0,
+            "candidate_start_sec": 214.0,
+            "candidate_end_sec": 216.0,
+            "duration_sec": 2.0,
+            "offset_sec": 82.0,
+            "lane_id": 82,
+            "static_similarity": 0.651258,
+            "dynamic_similarity": 0.597315,
+            "combined_similarity": 0.623704,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 80.0,
+            "query_end_sec": 82.0,
+            "candidate_start_sec": 119.0,
+            "candidate_end_sec": 121.0,
+            "duration_sec": 2.0,
+            "offset_sec": 39.0,
+            "lane_id": 39,
+            "static_similarity": 0.671574,
+            "dynamic_similarity": 0.570185,
+            "combined_similarity": 0.618806,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+        "file_name": "Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+        "track_id": "8732baad-119d-40af-b289-0571c8314c55",
+        "static_score": 0.378545,
+        "dynamic_score": 0.31698,
+        "combined_score": 0.346397,
+        "static_breakdown_v1": {
+          "pitch": 0.700467,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.989387
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.700467,
+          "vocal": 0.788429,
+          "instrument": 0.989387,
+          "literal": 0.000275
+        },
+        "static_fallback_score": 0.667538,
+        "static_fallback_breakdown": {
+          "harmony": 0.680485,
+          "vocal": 0.772881,
+          "instrument": 0.964236,
+          "literal": 0.028856
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.0643,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": -94.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 177.0,
+            "query_end_sec": 179.0,
+            "candidate_start_sec": 3.0,
+            "candidate_end_sec": 5.0,
+            "duration_sec": 2.0,
+            "offset_sec": -174.0,
+            "lane_id": -174,
+            "static_similarity": 0.711345,
+            "dynamic_similarity": 0.213376,
+            "combined_similarity": 0.389595,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 197.0,
+            "query_end_sec": 199.0,
+            "candidate_start_sec": 103.0,
+            "candidate_end_sec": 105.0,
+            "duration_sec": 2.0,
+            "offset_sec": -94.0,
+            "lane_id": -94,
+            "static_similarity": 0.666335,
+            "dynamic_similarity": 0.618139,
+            "combined_similarity": 0.641784,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 156.0,
+            "candidate_end_sec": 158.0,
+            "duration_sec": 2.0,
+            "offset_sec": -40.0,
+            "lane_id": -40,
+            "static_similarity": 0.663304,
+            "dynamic_similarity": 0.610959,
+            "combined_similarity": 0.636594,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 147.0,
+            "query_end_sec": 149.0,
+            "candidate_start_sec": 68.0,
+            "candidate_end_sec": 70.0,
+            "duration_sec": 2.0,
+            "offset_sec": -79.0,
+            "lane_id": -79,
+            "static_similarity": 0.65733,
+            "dynamic_similarity": 0.586098,
+            "combined_similarity": 0.620693,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 234.0,
+            "query_end_sec": 236.0,
+            "candidate_start_sec": 56.0,
+            "candidate_end_sec": 58.0,
+            "duration_sec": 2.0,
+            "offset_sec": -178.0,
+            "lane_id": -178,
+            "static_similarity": 0.637508,
+            "dynamic_similarity": 0.601058,
+            "combined_similarity": 0.619015,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 205.0,
+            "query_end_sec": 207.0,
+            "candidate_start_sec": 145.0,
+            "candidate_end_sec": 147.0,
+            "duration_sec": 2.0,
+            "offset_sec": -60.0,
+            "lane_id": -60,
+            "static_similarity": 0.634341,
+            "dynamic_similarity": 0.589462,
+            "combined_similarity": 0.61149,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+        "track_id": "2c87e3cc-2925-451c-864c-b1d0fc93bedc",
+        "static_score": 0.36476,
+        "dynamic_score": 0.315519,
+        "combined_score": 0.339248,
+        "static_breakdown_v1": {
+          "pitch": 0.630909,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.994179
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.630909,
+          "vocal": 0.82875,
+          "instrument": 0.994179,
+          "literal": 0.000297
+        },
+        "static_fallback_score": 0.67005,
+        "static_fallback_breakdown": {
+          "harmony": 0.673763,
+          "vocal": 0.816403,
+          "instrument": 0.957985,
+          "literal": 0.032666
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.0809,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -8.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 94.0,
+            "query_end_sec": 96.0,
+            "candidate_start_sec": 214.0,
+            "candidate_end_sec": 216.0,
+            "duration_sec": 2.0,
+            "offset_sec": 120.0,
+            "lane_id": 120,
+            "static_similarity": 0.674282,
+            "dynamic_similarity": 0.295455,
+            "combined_similarity": 0.446341,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 111.0,
+            "query_end_sec": 113.0,
+            "candidate_start_sec": 203.0,
+            "candidate_end_sec": 205.0,
+            "duration_sec": 2.0,
+            "offset_sec": 92.0,
+            "lane_id": 92,
+            "static_similarity": 0.682608,
+            "dynamic_similarity": 0.221773,
+            "combined_similarity": 0.389081,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 22.0,
+            "query_end_sec": 24.0,
+            "candidate_start_sec": 14.0,
+            "candidate_end_sec": 16.0,
+            "duration_sec": 2.0,
+            "offset_sec": -8.0,
+            "lane_id": -8,
+            "static_similarity": 0.569251,
+            "dynamic_similarity": 0.666482,
+            "combined_similarity": 0.61595,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 209.0,
+            "query_end_sec": 211.0,
+            "candidate_start_sec": 15.0,
+            "candidate_end_sec": 17.0,
+            "duration_sec": 2.0,
+            "offset_sec": -194.0,
+            "lane_id": -194,
+            "static_similarity": 0.592741,
+            "dynamic_similarity": 0.633994,
+            "combined_similarity": 0.613021,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 127.0,
+            "query_end_sec": 129.0,
+            "candidate_start_sec": 87.0,
+            "candidate_end_sec": 89.0,
+            "duration_sec": 2.0,
+            "offset_sec": -40.0,
+            "lane_id": -40,
+            "static_similarity": 0.642857,
+            "dynamic_similarity": 0.572787,
+            "combined_similarity": 0.606812,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 118.0,
+            "query_end_sec": 120.0,
+            "candidate_start_sec": 156.0,
+            "candidate_end_sec": 158.0,
+            "duration_sec": 2.0,
+            "offset_sec": 38.0,
+            "lane_id": 38,
+            "static_similarity": 0.615141,
+            "dynamic_similarity": 0.561762,
+            "combined_similarity": 0.587846,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 194.0,
+            "query_end_sec": 196.0,
+            "candidate_start_sec": 191.0,
+            "candidate_end_sec": 193.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.619083,
+            "dynamic_similarity": 0.555695,
+            "combined_similarity": 0.586534,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+        "track_id": "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+        "static_score": 0.358318,
+        "dynamic_score": 0.310378,
+        "combined_score": 0.333488,
+        "static_breakdown_v1": {
+          "pitch": 0.624804,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.995599
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.624804,
+          "vocal": 0.781887,
+          "instrument": 0.995599,
+          "literal": 0.000319
+        },
+        "static_fallback_score": 0.692708,
+        "static_fallback_breakdown": {
+          "harmony": 0.718962,
+          "vocal": 0.775604,
+          "instrument": 0.982784,
+          "literal": 0.047588
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0644,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 9,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 233.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 105.0,
+            "query_end_sec": 107.0,
+            "candidate_start_sec": 303.0,
+            "candidate_end_sec": 305.0,
+            "duration_sec": 2.0,
+            "offset_sec": 198.0,
+            "lane_id": 198,
+            "static_similarity": 0.672679,
+            "dynamic_similarity": 0.46256,
+            "combined_similarity": 0.557812,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 168.0,
+            "query_end_sec": 170.0,
+            "candidate_start_sec": 266.0,
+            "candidate_end_sec": 268.0,
+            "duration_sec": 2.0,
+            "offset_sec": 98.0,
+            "lane_id": 98,
+            "static_similarity": 0.673814,
+            "dynamic_similarity": 0.242026,
+            "combined_similarity": 0.403832,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 97.0,
+            "query_end_sec": 99.0,
+            "candidate_start_sec": 330.0,
+            "candidate_end_sec": 332.0,
+            "duration_sec": 2.0,
+            "offset_sec": 233.0,
+            "lane_id": 233,
+            "static_similarity": 0.632698,
+            "dynamic_similarity": 0.581908,
+            "combined_similarity": 0.606772,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 179.0,
+            "query_end_sec": 181.0,
+            "candidate_start_sec": 98.0,
+            "candidate_end_sec": 100.0,
+            "duration_sec": 2.0,
+            "offset_sec": -81.0,
+            "lane_id": -81,
+            "static_similarity": 0.600772,
+            "dynamic_similarity": 0.611955,
+            "combined_similarity": 0.606337,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 153.0,
+            "query_end_sec": 155.0,
+            "candidate_start_sec": 219.0,
+            "candidate_end_sec": 221.0,
+            "duration_sec": 2.0,
+            "offset_sec": 66.0,
+            "lane_id": 66,
+            "static_similarity": 0.617708,
+            "dynamic_similarity": 0.579626,
+            "combined_similarity": 0.598364,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 95.0,
+            "query_end_sec": 97.0,
+            "candidate_start_sec": 74.0,
+            "candidate_end_sec": 76.0,
+            "duration_sec": 2.0,
+            "offset_sec": -21.0,
+            "lane_id": -21,
+            "static_similarity": 0.616976,
+            "dynamic_similarity": 0.578066,
+            "combined_similarity": 0.597204,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 121.0,
+            "query_end_sec": 123.0,
+            "candidate_start_sec": 64.0,
+            "candidate_end_sec": 66.0,
+            "duration_sec": 2.0,
+            "offset_sec": -57.0,
+            "lane_id": -57,
+            "static_similarity": 0.608642,
+            "dynamic_similarity": 0.583665,
+            "combined_similarity": 0.596022,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+        "file_name": "Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+        "track_id": "229a8b9c-68d2-412a-8bfa-290e119ef113",
+        "static_score": 0.376771,
+        "dynamic_score": 0.308169,
+        "combined_score": 0.340748,
+        "static_breakdown_v1": {
+          "pitch": 0.690618,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.991871
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.690618,
+          "vocal": 0.750406,
+          "instrument": 0.991871,
+          "literal": 0.000292
+        },
+        "static_fallback_score": 0.666646,
+        "static_fallback_breakdown": {
+          "harmony": 0.683267,
+          "vocal": 0.740667,
+          "instrument": 0.974207,
+          "literal": 0.030162
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.0733,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": 117.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 177.0,
+            "query_end_sec": 179.0,
+            "candidate_start_sec": 182.0,
+            "candidate_end_sec": 184.0,
+            "duration_sec": 2.0,
+            "offset_sec": 5.0,
+            "lane_id": 5,
+            "static_similarity": 0.706279,
+            "dynamic_similarity": 0.334482,
+            "combined_similarity": 0.486043,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 52.0,
+            "query_end_sec": 54.0,
+            "candidate_start_sec": 169.0,
+            "candidate_end_sec": 171.0,
+            "duration_sec": 2.0,
+            "offset_sec": 117.0,
+            "lane_id": 117,
+            "static_similarity": 0.653207,
+            "dynamic_similarity": 0.6217,
+            "combined_similarity": 0.637259,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 55.0,
+            "query_end_sec": 57.0,
+            "candidate_start_sec": 28.0,
+            "candidate_end_sec": 30.0,
+            "duration_sec": 2.0,
+            "offset_sec": -27.0,
+            "lane_id": -27,
+            "static_similarity": 0.632492,
+            "dynamic_similarity": 0.628224,
+            "combined_similarity": 0.630355,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 154.0,
+            "query_end_sec": 156.0,
+            "candidate_start_sec": 92.0,
+            "candidate_end_sec": 94.0,
+            "duration_sec": 2.0,
+            "offset_sec": -62.0,
+            "lane_id": -62,
+            "static_similarity": 0.657906,
+            "dynamic_similarity": 0.553043,
+            "combined_similarity": 0.6032,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 174.0,
+            "candidate_end_sec": 176.0,
+            "duration_sec": 2.0,
+            "offset_sec": -22.0,
+            "lane_id": -22,
+            "static_similarity": 0.652781,
+            "dynamic_similarity": 0.557224,
+            "combined_similarity": 0.603113,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 117.0,
+            "query_end_sec": 119.0,
+            "candidate_start_sec": 114.0,
+            "candidate_end_sec": 116.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.651696,
+            "dynamic_similarity": 0.553181,
+            "combined_similarity": 0.600422,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+        "file_name": "Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+        "track_id": "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+        "static_score": 0.379342,
+        "dynamic_score": 0.305414,
+        "combined_score": 0.340377,
+        "static_breakdown_v1": {
+          "pitch": 0.693662,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.986345
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.693662,
+          "vocal": 0.772038,
+          "instrument": 0.986345,
+          "literal": 0.000356
+        },
+        "static_fallback_score": 0.64964,
+        "static_fallback_breakdown": {
+          "harmony": 0.65423,
+          "vocal": 0.754272,
+          "instrument": 0.949162,
+          "literal": 0.032036
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.0997,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -10.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 90.0,
+            "query_end_sec": 92.0,
+            "candidate_start_sec": 85.0,
+            "candidate_end_sec": 87.0,
+            "duration_sec": 2.0,
+            "offset_sec": -5.0,
+            "lane_id": -5,
+            "static_similarity": 0.707226,
+            "dynamic_similarity": 0.185881,
+            "combined_similarity": 0.362574,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 94.0,
+            "query_end_sec": 96.0,
+            "candidate_start_sec": 84.0,
+            "candidate_end_sec": 86.0,
+            "duration_sec": 2.0,
+            "offset_sec": -10.0,
+            "lane_id": -10,
+            "static_similarity": 0.703907,
+            "dynamic_similarity": 0.150865,
+            "combined_similarity": 0.325875,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 66.0,
+            "query_end_sec": 68.0,
+            "candidate_start_sec": 8.0,
+            "candidate_end_sec": 10.0,
+            "duration_sec": 2.0,
+            "offset_sec": -58.0,
+            "lane_id": -58,
+            "static_similarity": 0.639445,
+            "dynamic_similarity": 0.639523,
+            "combined_similarity": 0.639484,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 203.0,
+            "query_end_sec": 205.0,
+            "candidate_start_sec": 26.0,
+            "candidate_end_sec": 28.0,
+            "duration_sec": 2.0,
+            "offset_sec": -177.0,
+            "lane_id": -177,
+            "static_similarity": 0.650167,
+            "dynamic_similarity": 0.57534,
+            "combined_similarity": 0.61161,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 164.0,
+            "query_end_sec": 166.0,
+            "candidate_start_sec": 91.0,
+            "candidate_end_sec": 93.0,
+            "duration_sec": 2.0,
+            "offset_sec": -73.0,
+            "lane_id": -73,
+            "static_similarity": 0.657816,
+            "dynamic_similarity": 0.555445,
+            "combined_similarity": 0.604467,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 122.0,
+            "query_end_sec": 124.0,
+            "candidate_start_sec": 12.0,
+            "candidate_end_sec": 14.0,
+            "duration_sec": 2.0,
+            "offset_sec": -110.0,
+            "lane_id": -110,
+            "static_similarity": 0.644144,
+            "dynamic_similarity": 0.56032,
+            "combined_similarity": 0.600772,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 199.0,
+            "query_end_sec": 201.0,
+            "candidate_start_sec": 168.0,
+            "candidate_end_sec": 170.0,
+            "duration_sec": 2.0,
+            "offset_sec": -31.0,
+            "lane_id": -31,
+            "static_similarity": 0.649415,
+            "dynamic_similarity": 0.550538,
+            "combined_similarity": 0.597936,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/u.mp3",
+        "file_name": "u.mp3",
+        "track_id": "a065ea05-b680-4631-9529-76c1c9ef3882",
+        "static_score": 0.0,
+        "dynamic_score": 0.303932,
+        "combined_score": 0.0,
+        "static_breakdown_v1": {
+          "pitch": 0.0,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.0
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.0,
+          "vocal": 0.0,
+          "instrument": 0.0,
+          "literal": 0.0
+        },
+        "static_fallback_score": 0.672578,
+        "static_fallback_breakdown": {
+          "harmony": 0.697022,
+          "vocal": 0.747479,
+          "instrument": 0.963711,
+          "literal": 0.03912
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.067,
+        "n_structural_matches": 0,
+        "n_vibe_matches": 9,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -83.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 58.0,
+            "candidate_end_sec": 60.0,
+            "duration_sec": 2.0,
+            "offset_sec": -83.0,
+            "lane_id": -83,
+            "static_similarity": 0.718997,
+            "dynamic_similarity": 0.589058,
+            "combined_similarity": 0.650792,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 179.0,
+            "query_end_sec": 181.0,
+            "candidate_start_sec": 216.0,
+            "candidate_end_sec": 218.0,
+            "duration_sec": 2.0,
+            "offset_sec": 37.0,
+            "lane_id": 37,
+            "static_similarity": 0.689232,
+            "dynamic_similarity": 0.572755,
+            "combined_similarity": 0.6283,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 136.0,
+            "query_end_sec": 138.0,
+            "candidate_start_sec": 204.0,
+            "candidate_end_sec": 206.0,
+            "duration_sec": 2.0,
+            "offset_sec": 68.0,
+            "lane_id": 68,
+            "static_similarity": 0.690169,
+            "dynamic_similarity": 0.570835,
+            "combined_similarity": 0.627672,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 143.0,
+            "query_end_sec": 145.0,
+            "candidate_start_sec": 225.0,
+            "candidate_end_sec": 227.0,
+            "duration_sec": 2.0,
+            "offset_sec": 82.0,
+            "lane_id": 82,
+            "static_similarity": 0.690262,
+            "dynamic_similarity": 0.558308,
+            "combined_similarity": 0.620789,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 237.0,
+            "query_end_sec": 239.0,
+            "candidate_start_sec": 265.0,
+            "candidate_end_sec": 267.0,
+            "duration_sec": 2.0,
+            "offset_sec": 28.0,
+            "lane_id": 28,
+            "static_similarity": 0.596158,
+            "dynamic_similarity": 0.634108,
+            "combined_similarity": 0.61484,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+        "file_name": "Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+        "track_id": "ca012f83-84fa-4fca-961e-f36a3bf9f08a",
+        "static_score": 0.383365,
+        "dynamic_score": 0.302816,
+        "combined_score": 0.340719,
+        "static_breakdown_v1": {
+          "pitch": 0.724585,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.97886
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.724585,
+          "vocal": 0.78867,
+          "instrument": 0.97886,
+          "literal": 0.000222
+        },
+        "static_fallback_score": 0.74482,
+        "static_fallback_breakdown": {
+          "harmony": 0.859833,
+          "vocal": 0.778057,
+          "instrument": 0.951101,
+          "literal": 0.02274
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.1058,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": -53.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 141.0,
+            "candidate_end_sec": 143.0,
+            "duration_sec": 2.0,
+            "offset_sec": 0.0,
+            "lane_id": 0,
+            "static_similarity": 0.71864,
+            "dynamic_similarity": 0.32117,
+            "combined_similarity": 0.480422,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 193.0,
+            "query_end_sec": 195.0,
+            "candidate_start_sec": 140.0,
+            "candidate_end_sec": 142.0,
+            "duration_sec": 2.0,
+            "offset_sec": -53.0,
+            "lane_id": -53,
+            "static_similarity": 0.681287,
+            "dynamic_similarity": 0.591989,
+            "combined_similarity": 0.635071,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 153.0,
+            "query_end_sec": 155.0,
+            "candidate_start_sec": 144.0,
+            "candidate_end_sec": 146.0,
+            "duration_sec": 2.0,
+            "offset_sec": -9.0,
+            "lane_id": -9,
+            "static_similarity": 0.674336,
+            "dynamic_similarity": 0.594332,
+            "combined_similarity": 0.633071,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 121.0,
+            "candidate_end_sec": 123.0,
+            "duration_sec": 2.0,
+            "offset_sec": -20.0,
+            "lane_id": -20,
+            "static_similarity": 0.672854,
+            "dynamic_similarity": 0.544389,
+            "combined_similarity": 0.605223,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 222.0,
+            "query_end_sec": 224.0,
+            "candidate_start_sec": 7.0,
+            "candidate_end_sec": 9.0,
+            "duration_sec": 2.0,
+            "offset_sec": -215.0,
+            "lane_id": -215,
+            "static_similarity": 0.612595,
+            "dynamic_similarity": 0.592412,
+            "combined_similarity": 0.602419,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 3.0,
+            "query_end_sec": 5.0,
+            "candidate_start_sec": 114.0,
+            "candidate_end_sec": 116.0,
+            "duration_sec": 2.0,
+            "offset_sec": 111.0,
+            "lane_id": 111,
+            "static_similarity": 0.639556,
+            "dynamic_similarity": 0.561137,
+            "combined_similarity": 0.599065,
+            "constituent_matches": 1
+          }
+        ]
+      }
+    ],
+    "by_combined": [
+      {
+        "rank": 1,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Sakhi  Pachchadanamey song.mp3",
+        "file_name": "Sakhi  Pachchadanamey song.mp3",
+        "track_id": "01c5a75a-e9cf-4919-bf29-121842e4187a",
+        "static_score": 0.39448,
+        "dynamic_score": 0.320823,
+        "combined_score": 0.35575,
+        "static_breakdown_v1": {
+          "pitch": 0.776336,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.989793
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.776336,
+          "vocal": 0.812022,
+          "instrument": 0.989793,
+          "literal": 0.000496
+        },
+        "static_fallback_score": 0.76578,
+        "static_fallback_breakdown": {
+          "harmony": 0.88056,
+          "vocal": 0.805041,
+          "instrument": 0.955621,
+          "literal": 0.065779
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0608,
+        "n_structural_matches": 3,
+        "n_vibe_matches": 8,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 8.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 134.0,
+            "query_end_sec": 136.0,
+            "candidate_start_sec": 59.0,
+            "candidate_end_sec": 61.0,
+            "duration_sec": 2.0,
+            "offset_sec": -75.0,
+            "lane_id": -75,
+            "static_similarity": 0.742915,
+            "dynamic_similarity": 0.280365,
+            "combined_similarity": 0.456385,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 159.0,
+            "query_end_sec": 161.0,
+            "candidate_start_sec": 51.0,
+            "candidate_end_sec": 53.0,
+            "duration_sec": 2.0,
+            "offset_sec": -108.0,
+            "lane_id": -108,
+            "static_similarity": 0.745033,
+            "dynamic_similarity": 0.266633,
+            "combined_similarity": 0.445702,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 205.0,
+            "query_end_sec": 207.0,
+            "candidate_start_sec": 52.0,
+            "candidate_end_sec": 54.0,
+            "duration_sec": 2.0,
+            "offset_sec": -153.0,
+            "lane_id": -153,
+            "static_similarity": 0.743286,
+            "dynamic_similarity": 0.201177,
+            "combined_similarity": 0.386693,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 115.0,
+            "query_end_sec": 117.0,
+            "candidate_start_sec": 123.0,
+            "candidate_end_sec": 125.0,
+            "duration_sec": 2.0,
+            "offset_sec": 8.0,
+            "lane_id": 8,
+            "static_similarity": 0.701073,
+            "dynamic_similarity": 0.633716,
+            "combined_similarity": 0.666544,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 89.0,
+            "query_end_sec": 91.0,
+            "candidate_start_sec": 177.0,
+            "candidate_end_sec": 179.0,
+            "duration_sec": 2.0,
+            "offset_sec": 88.0,
+            "lane_id": 88,
+            "static_similarity": 0.666897,
+            "dynamic_similarity": 0.627837,
+            "combined_similarity": 0.647073,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 215.0,
+            "query_end_sec": 217.0,
+            "candidate_start_sec": 188.0,
+            "candidate_end_sec": 190.0,
+            "duration_sec": 2.0,
+            "offset_sec": -27.0,
+            "lane_id": -27,
+            "static_similarity": 0.687205,
+            "dynamic_similarity": 0.606214,
+            "combined_similarity": 0.64544,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 139.0,
+            "query_end_sec": 141.0,
+            "candidate_start_sec": 143.0,
+            "candidate_end_sec": 145.0,
+            "duration_sec": 2.0,
+            "offset_sec": 4.0,
+            "lane_id": 4,
+            "static_similarity": 0.685556,
+            "dynamic_similarity": 0.598838,
+            "combined_similarity": 0.640732,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 162.0,
+            "query_end_sec": 164.0,
+            "candidate_start_sec": 117.0,
+            "candidate_end_sec": 119.0,
+            "duration_sec": 2.0,
+            "offset_sec": -45.0,
+            "lane_id": -45,
+            "static_similarity": 0.680248,
+            "dynamic_similarity": 0.590125,
+            "combined_similarity": 0.633587,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+        "file_name": "Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+        "track_id": "64ce0427-0730-4186-86ff-fe468ab3d109",
+        "static_score": 0.356254,
+        "dynamic_score": 0.350593,
+        "combined_score": 0.353412,
+        "static_breakdown_v1": {
+          "pitch": 0.633689,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.982036
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.633689,
+          "vocal": 0.739813,
+          "instrument": 0.982036,
+          "literal": 0.000196
+        },
+        "static_fallback_score": 0.611586,
+        "static_fallback_breakdown": {
+          "harmony": 0.557044,
+          "vocal": 0.737448,
+          "instrument": 0.987541,
+          "literal": 0.022759
+        },
+        "total_matched_duration_sec": 12.0,
+        "query_coverage": 0.0502,
+        "candidate_coverage": 0.0507,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 5,
+        "n_total_matches": 6,
+        "dominant_lane_offset_sec": 95.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 79.0,
+            "query_end_sec": 81.0,
+            "candidate_start_sec": 1.0,
+            "candidate_end_sec": 3.0,
+            "duration_sec": 2.0,
+            "offset_sec": -78.0,
+            "lane_id": -78,
+            "static_similarity": 0.678457,
+            "dynamic_similarity": 0.23649,
+            "combined_similarity": 0.40056,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 131.0,
+            "query_end_sec": 133.0,
+            "candidate_start_sec": 226.0,
+            "candidate_end_sec": 228.0,
+            "duration_sec": 2.0,
+            "offset_sec": 95.0,
+            "lane_id": 95,
+            "static_similarity": 0.637431,
+            "dynamic_similarity": 0.681506,
+            "combined_similarity": 0.6591,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 110.0,
+            "query_end_sec": 112.0,
+            "candidate_start_sec": 227.0,
+            "candidate_end_sec": 229.0,
+            "duration_sec": 2.0,
+            "offset_sec": 117.0,
+            "lane_id": 117,
+            "static_similarity": 0.626071,
+            "dynamic_similarity": 0.681193,
+            "combined_similarity": 0.653051,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 128.0,
+            "query_end_sec": 130.0,
+            "candidate_start_sec": 209.0,
+            "candidate_end_sec": 211.0,
+            "duration_sec": 2.0,
+            "offset_sec": 81.0,
+            "lane_id": 81,
+            "static_similarity": 0.622152,
+            "dynamic_similarity": 0.655353,
+            "combined_similarity": 0.638537,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 146.0,
+            "query_end_sec": 148.0,
+            "candidate_start_sec": 208.0,
+            "candidate_end_sec": 210.0,
+            "duration_sec": 2.0,
+            "offset_sec": 62.0,
+            "lane_id": 62,
+            "static_similarity": 0.602402,
+            "dynamic_similarity": 0.663984,
+            "combined_similarity": 0.632444,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 4.0,
+            "query_end_sec": 6.0,
+            "candidate_start_sec": 49.0,
+            "candidate_end_sec": 51.0,
+            "duration_sec": 2.0,
+            "offset_sec": 45.0,
+            "lane_id": 45,
+            "static_similarity": 0.605824,
+            "dynamic_similarity": 0.656341,
+            "combined_similarity": 0.630577,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Remember the Rain.mp3",
+        "file_name": "Remember the Rain.mp3",
+        "track_id": "5731f134-254e-4120-bce7-e1ce0e426b4d",
+        "static_score": 0.392341,
+        "dynamic_score": 0.317052,
+        "combined_score": 0.352694,
+        "static_breakdown_v1": {
+          "pitch": 0.745083,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.991122
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.745083,
+          "vocal": 0.810239,
+          "instrument": 0.991122,
+          "literal": 0.000294
+        },
+        "static_fallback_score": 0.673143,
+        "static_fallback_breakdown": {
+          "harmony": 0.693872,
+          "vocal": 0.785781,
+          "instrument": 0.947514,
+          "literal": 0.041034
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0786,
+        "n_structural_matches": 3,
+        "n_vibe_matches": 8,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 156.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 161.0,
+            "query_end_sec": 163.0,
+            "candidate_start_sec": 263.0,
+            "candidate_end_sec": 265.0,
+            "duration_sec": 2.0,
+            "offset_sec": 102.0,
+            "lane_id": 102,
+            "static_similarity": 0.726534,
+            "dynamic_similarity": 0.245826,
+            "combined_similarity": 0.422612,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 56.0,
+            "query_end_sec": 58.0,
+            "candidate_start_sec": 258.0,
+            "candidate_end_sec": 260.0,
+            "duration_sec": 2.0,
+            "offset_sec": 202.0,
+            "lane_id": 202,
+            "static_similarity": 0.727519,
+            "dynamic_similarity": 0.196926,
+            "combined_similarity": 0.378507,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 61.0,
+            "query_end_sec": 63.0,
+            "candidate_start_sec": 262.0,
+            "candidate_end_sec": 264.0,
+            "duration_sec": 2.0,
+            "offset_sec": 201.0,
+            "lane_id": 201,
+            "static_similarity": 0.728546,
+            "dynamic_similarity": 0.173012,
+            "combined_similarity": 0.355031,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 105.0,
+            "query_end_sec": 107.0,
+            "candidate_start_sec": 261.0,
+            "candidate_end_sec": 263.0,
+            "duration_sec": 2.0,
+            "offset_sec": 156.0,
+            "lane_id": 156,
+            "static_similarity": 0.685271,
+            "dynamic_similarity": 0.586096,
+            "combined_similarity": 0.633746,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 145.0,
+            "query_end_sec": 147.0,
+            "candidate_start_sec": 190.0,
+            "candidate_end_sec": 192.0,
+            "duration_sec": 2.0,
+            "offset_sec": 45.0,
+            "lane_id": 45,
+            "static_similarity": 0.648228,
+            "dynamic_similarity": 0.612111,
+            "combined_similarity": 0.629911,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 210.0,
+            "query_end_sec": 212.0,
+            "candidate_start_sec": 213.0,
+            "candidate_end_sec": 215.0,
+            "duration_sec": 2.0,
+            "offset_sec": 3.0,
+            "lane_id": 3,
+            "static_similarity": 0.656392,
+            "dynamic_similarity": 0.59851,
+            "combined_similarity": 0.626783,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 132.0,
+            "query_end_sec": 134.0,
+            "candidate_start_sec": 214.0,
+            "candidate_end_sec": 216.0,
+            "duration_sec": 2.0,
+            "offset_sec": 82.0,
+            "lane_id": 82,
+            "static_similarity": 0.651258,
+            "dynamic_similarity": 0.597315,
+            "combined_similarity": 0.623704,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 80.0,
+            "query_end_sec": 82.0,
+            "candidate_start_sec": 119.0,
+            "candidate_end_sec": 121.0,
+            "duration_sec": 2.0,
+            "offset_sec": 39.0,
+            "lane_id": 39,
+            "static_similarity": 0.671574,
+            "dynamic_similarity": 0.570185,
+            "combined_similarity": 0.618806,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+        "file_name": "Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+        "track_id": "8732baad-119d-40af-b289-0571c8314c55",
+        "static_score": 0.378545,
+        "dynamic_score": 0.31698,
+        "combined_score": 0.346397,
+        "static_breakdown_v1": {
+          "pitch": 0.700467,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.989387
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.700467,
+          "vocal": 0.788429,
+          "instrument": 0.989387,
+          "literal": 0.000275
+        },
+        "static_fallback_score": 0.667538,
+        "static_fallback_breakdown": {
+          "harmony": 0.680485,
+          "vocal": 0.772881,
+          "instrument": 0.964236,
+          "literal": 0.028856
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.0643,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": -94.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 177.0,
+            "query_end_sec": 179.0,
+            "candidate_start_sec": 3.0,
+            "candidate_end_sec": 5.0,
+            "duration_sec": 2.0,
+            "offset_sec": -174.0,
+            "lane_id": -174,
+            "static_similarity": 0.711345,
+            "dynamic_similarity": 0.213376,
+            "combined_similarity": 0.389595,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 197.0,
+            "query_end_sec": 199.0,
+            "candidate_start_sec": 103.0,
+            "candidate_end_sec": 105.0,
+            "duration_sec": 2.0,
+            "offset_sec": -94.0,
+            "lane_id": -94,
+            "static_similarity": 0.666335,
+            "dynamic_similarity": 0.618139,
+            "combined_similarity": 0.641784,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 156.0,
+            "candidate_end_sec": 158.0,
+            "duration_sec": 2.0,
+            "offset_sec": -40.0,
+            "lane_id": -40,
+            "static_similarity": 0.663304,
+            "dynamic_similarity": 0.610959,
+            "combined_similarity": 0.636594,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 147.0,
+            "query_end_sec": 149.0,
+            "candidate_start_sec": 68.0,
+            "candidate_end_sec": 70.0,
+            "duration_sec": 2.0,
+            "offset_sec": -79.0,
+            "lane_id": -79,
+            "static_similarity": 0.65733,
+            "dynamic_similarity": 0.586098,
+            "combined_similarity": 0.620693,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 234.0,
+            "query_end_sec": 236.0,
+            "candidate_start_sec": 56.0,
+            "candidate_end_sec": 58.0,
+            "duration_sec": 2.0,
+            "offset_sec": -178.0,
+            "lane_id": -178,
+            "static_similarity": 0.637508,
+            "dynamic_similarity": 0.601058,
+            "combined_similarity": 0.619015,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 205.0,
+            "query_end_sec": 207.0,
+            "candidate_start_sec": 145.0,
+            "candidate_end_sec": 147.0,
+            "duration_sec": 2.0,
+            "offset_sec": -60.0,
+            "lane_id": -60,
+            "static_similarity": 0.634341,
+            "dynamic_similarity": 0.589462,
+            "combined_similarity": 0.61149,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+        "file_name": "Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+        "track_id": "c48da44f-6b0c-4520-a384-598bd60fef95",
+        "static_score": 0.366613,
+        "dynamic_score": 0.321996,
+        "combined_score": 0.343581,
+        "static_breakdown_v1": {
+          "pitch": 0.677848,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.994581
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.677848,
+          "vocal": 0.763193,
+          "instrument": 0.994581,
+          "literal": 0.000383
+        },
+        "static_fallback_score": 0.67764,
+        "static_fallback_breakdown": {
+          "harmony": 0.715953,
+          "vocal": 0.755557,
+          "instrument": 0.947774,
+          "literal": 0.034559
+        },
+        "total_matched_duration_sec": 11.0,
+        "query_coverage": 0.046,
+        "candidate_coverage": 0.0741,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 4,
+        "n_total_matches": 5,
+        "dominant_lane_offset_sec": -189.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 140.0,
+            "query_end_sec": 142.0,
+            "candidate_start_sec": 137.0,
+            "candidate_end_sec": 139.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.700977,
+            "dynamic_similarity": 0.281946,
+            "combined_similarity": 0.444564,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 199.0,
+            "query_end_sec": 202.0,
+            "candidate_start_sec": 10.0,
+            "candidate_end_sec": 13.0,
+            "duration_sec": 3.0,
+            "offset_sec": -189.0,
+            "lane_id": -189,
+            "static_similarity": 0.620706,
+            "dynamic_similarity": 0.699471,
+            "combined_similarity": 0.658697,
+            "constituent_matches": 2
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 39.0,
+            "candidate_end_sec": 41.0,
+            "duration_sec": 2.0,
+            "offset_sec": -86.0,
+            "lane_id": -86,
+            "static_similarity": 0.662333,
+            "dynamic_similarity": 0.590748,
+            "combined_similarity": 0.625517,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 139.0,
+            "query_end_sec": 141.0,
+            "candidate_start_sec": 59.0,
+            "candidate_end_sec": 61.0,
+            "duration_sec": 2.0,
+            "offset_sec": -80.0,
+            "lane_id": -80,
+            "static_similarity": 0.661348,
+            "dynamic_similarity": 0.561133,
+            "combined_similarity": 0.609183,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 4.0,
+            "candidate_end_sec": 6.0,
+            "duration_sec": 2.0,
+            "offset_sec": -192.0,
+            "lane_id": -192,
+            "static_similarity": 0.637413,
+            "dynamic_similarity": 0.569416,
+            "combined_similarity": 0.602456,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - luther (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - luther (Official Audio).mp3",
+        "track_id": "1d696187-a439-4a17-bd66-9ea105dcd002",
+        "static_score": 0.357422,
+        "dynamic_score": 0.327665,
+        "combined_score": 0.34222,
+        "static_breakdown_v1": {
+          "pitch": 0.604809,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.975361
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.604809,
+          "vocal": 0.854936,
+          "instrument": 0.975361,
+          "literal": 0.000333
+        },
+        "static_fallback_score": 0.622359,
+        "static_fallback_breakdown": {
+          "harmony": 0.541825,
+          "vocal": 0.884113,
+          "instrument": 0.962335,
+          "literal": 0.035579
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.1013,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": 33.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 93.0,
+            "query_end_sec": 95.0,
+            "candidate_start_sec": 154.0,
+            "candidate_end_sec": 156.0,
+            "duration_sec": 2.0,
+            "offset_sec": 61.0,
+            "lane_id": 61,
+            "static_similarity": 0.664624,
+            "dynamic_similarity": 0.211093,
+            "combined_similarity": 0.374563,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 137.0,
+            "candidate_end_sec": 139.0,
+            "duration_sec": 2.0,
+            "offset_sec": 12.0,
+            "lane_id": 12,
+            "static_similarity": 0.664967,
+            "dynamic_similarity": 0.180907,
+            "combined_similarity": 0.346839,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 126.0,
+            "query_end_sec": 128.0,
+            "candidate_start_sec": 159.0,
+            "candidate_end_sec": 161.0,
+            "duration_sec": 2.0,
+            "offset_sec": 33.0,
+            "lane_id": 33,
+            "static_similarity": 0.623931,
+            "dynamic_similarity": 0.659432,
+            "combined_similarity": 0.641436,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 203.0,
+            "query_end_sec": 205.0,
+            "candidate_start_sec": 9.0,
+            "candidate_end_sec": 11.0,
+            "duration_sec": 2.0,
+            "offset_sec": -194.0,
+            "lane_id": -194,
+            "static_similarity": 0.550847,
+            "dynamic_similarity": 0.679186,
+            "combined_similarity": 0.61166,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 182.0,
+            "query_end_sec": 184.0,
+            "candidate_start_sec": 101.0,
+            "candidate_end_sec": 103.0,
+            "duration_sec": 2.0,
+            "offset_sec": -81.0,
+            "lane_id": -81,
+            "static_similarity": 0.626301,
+            "dynamic_similarity": 0.590661,
+            "combined_similarity": 0.60822,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 125.0,
+            "query_end_sec": 127.0,
+            "candidate_start_sec": 61.0,
+            "candidate_end_sec": 63.0,
+            "duration_sec": 2.0,
+            "offset_sec": -64.0,
+            "lane_id": -64,
+            "static_similarity": 0.604793,
+            "dynamic_similarity": 0.587963,
+            "combined_similarity": 0.596318,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 228.0,
+            "query_end_sec": 230.0,
+            "candidate_start_sec": 48.0,
+            "candidate_end_sec": 50.0,
+            "duration_sec": 2.0,
+            "offset_sec": -180.0,
+            "lane_id": -180,
+            "static_similarity": 0.606922,
+            "dynamic_similarity": 0.581736,
+            "combined_similarity": 0.594195,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+        "file_name": "Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+        "track_id": "229a8b9c-68d2-412a-8bfa-290e119ef113",
+        "static_score": 0.376771,
+        "dynamic_score": 0.308169,
+        "combined_score": 0.340748,
+        "static_breakdown_v1": {
+          "pitch": 0.690618,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.991871
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.690618,
+          "vocal": 0.750406,
+          "instrument": 0.991871,
+          "literal": 0.000292
+        },
+        "static_fallback_score": 0.666646,
+        "static_fallback_breakdown": {
+          "harmony": 0.683267,
+          "vocal": 0.740667,
+          "instrument": 0.974207,
+          "literal": 0.030162
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.0733,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": 117.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 177.0,
+            "query_end_sec": 179.0,
+            "candidate_start_sec": 182.0,
+            "candidate_end_sec": 184.0,
+            "duration_sec": 2.0,
+            "offset_sec": 5.0,
+            "lane_id": 5,
+            "static_similarity": 0.706279,
+            "dynamic_similarity": 0.334482,
+            "combined_similarity": 0.486043,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 52.0,
+            "query_end_sec": 54.0,
+            "candidate_start_sec": 169.0,
+            "candidate_end_sec": 171.0,
+            "duration_sec": 2.0,
+            "offset_sec": 117.0,
+            "lane_id": 117,
+            "static_similarity": 0.653207,
+            "dynamic_similarity": 0.6217,
+            "combined_similarity": 0.637259,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 55.0,
+            "query_end_sec": 57.0,
+            "candidate_start_sec": 28.0,
+            "candidate_end_sec": 30.0,
+            "duration_sec": 2.0,
+            "offset_sec": -27.0,
+            "lane_id": -27,
+            "static_similarity": 0.632492,
+            "dynamic_similarity": 0.628224,
+            "combined_similarity": 0.630355,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 154.0,
+            "query_end_sec": 156.0,
+            "candidate_start_sec": 92.0,
+            "candidate_end_sec": 94.0,
+            "duration_sec": 2.0,
+            "offset_sec": -62.0,
+            "lane_id": -62,
+            "static_similarity": 0.657906,
+            "dynamic_similarity": 0.553043,
+            "combined_similarity": 0.6032,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 196.0,
+            "query_end_sec": 198.0,
+            "candidate_start_sec": 174.0,
+            "candidate_end_sec": 176.0,
+            "duration_sec": 2.0,
+            "offset_sec": -22.0,
+            "lane_id": -22,
+            "static_similarity": 0.652781,
+            "dynamic_similarity": 0.557224,
+            "combined_similarity": 0.603113,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 117.0,
+            "query_end_sec": 119.0,
+            "candidate_start_sec": 114.0,
+            "candidate_end_sec": 116.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.651696,
+            "dynamic_similarity": 0.553181,
+            "combined_similarity": 0.600422,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+        "file_name": "Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+        "track_id": "ca012f83-84fa-4fca-961e-f36a3bf9f08a",
+        "static_score": 0.383365,
+        "dynamic_score": 0.302816,
+        "combined_score": 0.340719,
+        "static_breakdown_v1": {
+          "pitch": 0.724585,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.97886
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.724585,
+          "vocal": 0.78867,
+          "instrument": 0.97886,
+          "literal": 0.000222
+        },
+        "static_fallback_score": 0.74482,
+        "static_fallback_breakdown": {
+          "harmony": 0.859833,
+          "vocal": 0.778057,
+          "instrument": 0.951101,
+          "literal": 0.02274
+        },
+        "total_matched_duration_sec": 16.0,
+        "query_coverage": 0.0669,
+        "candidate_coverage": 0.1058,
+        "n_structural_matches": 1,
+        "n_vibe_matches": 7,
+        "n_total_matches": 8,
+        "dominant_lane_offset_sec": -53.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 141.0,
+            "candidate_end_sec": 143.0,
+            "duration_sec": 2.0,
+            "offset_sec": 0.0,
+            "lane_id": 0,
+            "static_similarity": 0.71864,
+            "dynamic_similarity": 0.32117,
+            "combined_similarity": 0.480422,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 193.0,
+            "query_end_sec": 195.0,
+            "candidate_start_sec": 140.0,
+            "candidate_end_sec": 142.0,
+            "duration_sec": 2.0,
+            "offset_sec": -53.0,
+            "lane_id": -53,
+            "static_similarity": 0.681287,
+            "dynamic_similarity": 0.591989,
+            "combined_similarity": 0.635071,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 153.0,
+            "query_end_sec": 155.0,
+            "candidate_start_sec": 144.0,
+            "candidate_end_sec": 146.0,
+            "duration_sec": 2.0,
+            "offset_sec": -9.0,
+            "lane_id": -9,
+            "static_similarity": 0.674336,
+            "dynamic_similarity": 0.594332,
+            "combined_similarity": 0.633071,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 121.0,
+            "candidate_end_sec": 123.0,
+            "duration_sec": 2.0,
+            "offset_sec": -20.0,
+            "lane_id": -20,
+            "static_similarity": 0.672854,
+            "dynamic_similarity": 0.544389,
+            "combined_similarity": 0.605223,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 222.0,
+            "query_end_sec": 224.0,
+            "candidate_start_sec": 7.0,
+            "candidate_end_sec": 9.0,
+            "duration_sec": 2.0,
+            "offset_sec": -215.0,
+            "lane_id": -215,
+            "static_similarity": 0.612595,
+            "dynamic_similarity": 0.592412,
+            "combined_similarity": 0.602419,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 3.0,
+            "query_end_sec": 5.0,
+            "candidate_start_sec": 114.0,
+            "candidate_end_sec": 116.0,
+            "duration_sec": 2.0,
+            "offset_sec": 111.0,
+            "lane_id": 111,
+            "static_similarity": 0.639556,
+            "dynamic_similarity": 0.561137,
+            "combined_similarity": 0.599065,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+        "file_name": "Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+        "track_id": "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+        "static_score": 0.379342,
+        "dynamic_score": 0.305414,
+        "combined_score": 0.340377,
+        "static_breakdown_v1": {
+          "pitch": 0.693662,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.986345
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.693662,
+          "vocal": 0.772038,
+          "instrument": 0.986345,
+          "literal": 0.000356
+        },
+        "static_fallback_score": 0.64964,
+        "static_fallback_breakdown": {
+          "harmony": 0.65423,
+          "vocal": 0.754272,
+          "instrument": 0.949162,
+          "literal": 0.032036
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.0997,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -10.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 90.0,
+            "query_end_sec": 92.0,
+            "candidate_start_sec": 85.0,
+            "candidate_end_sec": 87.0,
+            "duration_sec": 2.0,
+            "offset_sec": -5.0,
+            "lane_id": -5,
+            "static_similarity": 0.707226,
+            "dynamic_similarity": 0.185881,
+            "combined_similarity": 0.362574,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 94.0,
+            "query_end_sec": 96.0,
+            "candidate_start_sec": 84.0,
+            "candidate_end_sec": 86.0,
+            "duration_sec": 2.0,
+            "offset_sec": -10.0,
+            "lane_id": -10,
+            "static_similarity": 0.703907,
+            "dynamic_similarity": 0.150865,
+            "combined_similarity": 0.325875,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 66.0,
+            "query_end_sec": 68.0,
+            "candidate_start_sec": 8.0,
+            "candidate_end_sec": 10.0,
+            "duration_sec": 2.0,
+            "offset_sec": -58.0,
+            "lane_id": -58,
+            "static_similarity": 0.639445,
+            "dynamic_similarity": 0.639523,
+            "combined_similarity": 0.639484,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 203.0,
+            "query_end_sec": 205.0,
+            "candidate_start_sec": 26.0,
+            "candidate_end_sec": 28.0,
+            "duration_sec": 2.0,
+            "offset_sec": -177.0,
+            "lane_id": -177,
+            "static_similarity": 0.650167,
+            "dynamic_similarity": 0.57534,
+            "combined_similarity": 0.61161,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 164.0,
+            "query_end_sec": 166.0,
+            "candidate_start_sec": 91.0,
+            "candidate_end_sec": 93.0,
+            "duration_sec": 2.0,
+            "offset_sec": -73.0,
+            "lane_id": -73,
+            "static_similarity": 0.657816,
+            "dynamic_similarity": 0.555445,
+            "combined_similarity": 0.604467,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 122.0,
+            "query_end_sec": 124.0,
+            "candidate_start_sec": 12.0,
+            "candidate_end_sec": 14.0,
+            "duration_sec": 2.0,
+            "offset_sec": -110.0,
+            "lane_id": -110,
+            "static_similarity": 0.644144,
+            "dynamic_similarity": 0.56032,
+            "combined_similarity": 0.600772,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 199.0,
+            "query_end_sec": 201.0,
+            "candidate_start_sec": 168.0,
+            "candidate_end_sec": 170.0,
+            "duration_sec": 2.0,
+            "offset_sec": -31.0,
+            "lane_id": -31,
+            "static_similarity": 0.649415,
+            "dynamic_similarity": 0.550538,
+            "combined_similarity": 0.597936,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+        "track_id": "2c87e3cc-2925-451c-864c-b1d0fc93bedc",
+        "static_score": 0.36476,
+        "dynamic_score": 0.315519,
+        "combined_score": 0.339248,
+        "static_breakdown_v1": {
+          "pitch": 0.630909,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.994179
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.630909,
+          "vocal": 0.82875,
+          "instrument": 0.994179,
+          "literal": 0.000297
+        },
+        "static_fallback_score": 0.67005,
+        "static_fallback_breakdown": {
+          "harmony": 0.673763,
+          "vocal": 0.816403,
+          "instrument": 0.957985,
+          "literal": 0.032666
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.0809,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 7,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -8.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 94.0,
+            "query_end_sec": 96.0,
+            "candidate_start_sec": 214.0,
+            "candidate_end_sec": 216.0,
+            "duration_sec": 2.0,
+            "offset_sec": 120.0,
+            "lane_id": 120,
+            "static_similarity": 0.674282,
+            "dynamic_similarity": 0.295455,
+            "combined_similarity": 0.446341,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 111.0,
+            "query_end_sec": 113.0,
+            "candidate_start_sec": 203.0,
+            "candidate_end_sec": 205.0,
+            "duration_sec": 2.0,
+            "offset_sec": 92.0,
+            "lane_id": 92,
+            "static_similarity": 0.682608,
+            "dynamic_similarity": 0.221773,
+            "combined_similarity": 0.389081,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 22.0,
+            "query_end_sec": 24.0,
+            "candidate_start_sec": 14.0,
+            "candidate_end_sec": 16.0,
+            "duration_sec": 2.0,
+            "offset_sec": -8.0,
+            "lane_id": -8,
+            "static_similarity": 0.569251,
+            "dynamic_similarity": 0.666482,
+            "combined_similarity": 0.61595,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 209.0,
+            "query_end_sec": 211.0,
+            "candidate_start_sec": 15.0,
+            "candidate_end_sec": 17.0,
+            "duration_sec": 2.0,
+            "offset_sec": -194.0,
+            "lane_id": -194,
+            "static_similarity": 0.592741,
+            "dynamic_similarity": 0.633994,
+            "combined_similarity": 0.613021,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 127.0,
+            "query_end_sec": 129.0,
+            "candidate_start_sec": 87.0,
+            "candidate_end_sec": 89.0,
+            "duration_sec": 2.0,
+            "offset_sec": -40.0,
+            "lane_id": -40,
+            "static_similarity": 0.642857,
+            "dynamic_similarity": 0.572787,
+            "combined_similarity": 0.606812,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 118.0,
+            "query_end_sec": 120.0,
+            "candidate_start_sec": 156.0,
+            "candidate_end_sec": 158.0,
+            "duration_sec": 2.0,
+            "offset_sec": 38.0,
+            "lane_id": 38,
+            "static_similarity": 0.615141,
+            "dynamic_similarity": 0.561762,
+            "combined_similarity": 0.587846,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 194.0,
+            "query_end_sec": 196.0,
+            "candidate_start_sec": 191.0,
+            "candidate_end_sec": 193.0,
+            "duration_sec": 2.0,
+            "offset_sec": -3.0,
+            "lane_id": -3,
+            "static_similarity": 0.619083,
+            "dynamic_similarity": 0.555695,
+            "combined_similarity": 0.586534,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+        "file_name": "Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+        "track_id": "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+        "static_score": 0.358318,
+        "dynamic_score": 0.310378,
+        "combined_score": 0.333488,
+        "static_breakdown_v1": {
+          "pitch": 0.624804,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.995599
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.624804,
+          "vocal": 0.781887,
+          "instrument": 0.995599,
+          "literal": 0.000319
+        },
+        "static_fallback_score": 0.692708,
+        "static_fallback_breakdown": {
+          "harmony": 0.718962,
+          "vocal": 0.775604,
+          "instrument": 0.982784,
+          "literal": 0.047588
+        },
+        "total_matched_duration_sec": 22.0,
+        "query_coverage": 0.092,
+        "candidate_coverage": 0.0644,
+        "n_structural_matches": 2,
+        "n_vibe_matches": 9,
+        "n_total_matches": 11,
+        "dominant_lane_offset_sec": 233.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [
+          {
+            "query_start_sec": 105.0,
+            "query_end_sec": 107.0,
+            "candidate_start_sec": 303.0,
+            "candidate_end_sec": 305.0,
+            "duration_sec": 2.0,
+            "offset_sec": 198.0,
+            "lane_id": 198,
+            "static_similarity": 0.672679,
+            "dynamic_similarity": 0.46256,
+            "combined_similarity": 0.557812,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 168.0,
+            "query_end_sec": 170.0,
+            "candidate_start_sec": 266.0,
+            "candidate_end_sec": 268.0,
+            "duration_sec": 2.0,
+            "offset_sec": 98.0,
+            "lane_id": 98,
+            "static_similarity": 0.673814,
+            "dynamic_similarity": 0.242026,
+            "combined_similarity": 0.403832,
+            "constituent_matches": 1
+          }
+        ],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 97.0,
+            "query_end_sec": 99.0,
+            "candidate_start_sec": 330.0,
+            "candidate_end_sec": 332.0,
+            "duration_sec": 2.0,
+            "offset_sec": 233.0,
+            "lane_id": 233,
+            "static_similarity": 0.632698,
+            "dynamic_similarity": 0.581908,
+            "combined_similarity": 0.606772,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 179.0,
+            "query_end_sec": 181.0,
+            "candidate_start_sec": 98.0,
+            "candidate_end_sec": 100.0,
+            "duration_sec": 2.0,
+            "offset_sec": -81.0,
+            "lane_id": -81,
+            "static_similarity": 0.600772,
+            "dynamic_similarity": 0.611955,
+            "combined_similarity": 0.606337,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 153.0,
+            "query_end_sec": 155.0,
+            "candidate_start_sec": 219.0,
+            "candidate_end_sec": 221.0,
+            "duration_sec": 2.0,
+            "offset_sec": 66.0,
+            "lane_id": 66,
+            "static_similarity": 0.617708,
+            "dynamic_similarity": 0.579626,
+            "combined_similarity": 0.598364,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 95.0,
+            "query_end_sec": 97.0,
+            "candidate_start_sec": 74.0,
+            "candidate_end_sec": 76.0,
+            "duration_sec": 2.0,
+            "offset_sec": -21.0,
+            "lane_id": -21,
+            "static_similarity": 0.616976,
+            "dynamic_similarity": 0.578066,
+            "combined_similarity": 0.597204,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 121.0,
+            "query_end_sec": 123.0,
+            "candidate_start_sec": 64.0,
+            "candidate_end_sec": 66.0,
+            "duration_sec": 2.0,
+            "offset_sec": -57.0,
+            "lane_id": -57,
+            "static_similarity": 0.608642,
+            "dynamic_similarity": 0.583665,
+            "combined_similarity": 0.596022,
+            "constituent_matches": 1
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "file_path": "/Users/pranavnair/Desktop/Sound Genome Test Files/SGP Model Test (10 Tracks)/Test Songs/u.mp3",
+        "file_name": "u.mp3",
+        "track_id": "a065ea05-b680-4631-9529-76c1c9ef3882",
+        "static_score": 0.0,
+        "dynamic_score": 0.303932,
+        "combined_score": 0.0,
+        "static_breakdown_v1": {
+          "pitch": 0.0,
+          "time": 0.0,
+          "loudness": 0.0,
+          "timbre": 0.0
+        },
+        "static_breakdown_v2_aligned": {
+          "harmony": 0.0,
+          "vocal": 0.0,
+          "instrument": 0.0,
+          "literal": 0.0
+        },
+        "static_fallback_score": 0.672578,
+        "static_fallback_breakdown": {
+          "harmony": 0.697022,
+          "vocal": 0.747479,
+          "instrument": 0.963711,
+          "literal": 0.03912
+        },
+        "total_matched_duration_sec": 18.0,
+        "query_coverage": 0.0753,
+        "candidate_coverage": 0.067,
+        "n_structural_matches": 0,
+        "n_vibe_matches": 9,
+        "n_total_matches": 9,
+        "dominant_lane_offset_sec": -83.0,
+        "retrieval_lanes_found_by": [
+          "constellation",
+          "vibe"
+        ],
+        "top_structural_matches": [],
+        "top_vibe_matches": [
+          {
+            "query_start_sec": 141.0,
+            "query_end_sec": 143.0,
+            "candidate_start_sec": 58.0,
+            "candidate_end_sec": 60.0,
+            "duration_sec": 2.0,
+            "offset_sec": -83.0,
+            "lane_id": -83,
+            "static_similarity": 0.718997,
+            "dynamic_similarity": 0.589058,
+            "combined_similarity": 0.650792,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 179.0,
+            "query_end_sec": 181.0,
+            "candidate_start_sec": 216.0,
+            "candidate_end_sec": 218.0,
+            "duration_sec": 2.0,
+            "offset_sec": 37.0,
+            "lane_id": 37,
+            "static_similarity": 0.689232,
+            "dynamic_similarity": 0.572755,
+            "combined_similarity": 0.6283,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 136.0,
+            "query_end_sec": 138.0,
+            "candidate_start_sec": 204.0,
+            "candidate_end_sec": 206.0,
+            "duration_sec": 2.0,
+            "offset_sec": 68.0,
+            "lane_id": 68,
+            "static_similarity": 0.690169,
+            "dynamic_similarity": 0.570835,
+            "combined_similarity": 0.627672,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 143.0,
+            "query_end_sec": 145.0,
+            "candidate_start_sec": 225.0,
+            "candidate_end_sec": 227.0,
+            "duration_sec": 2.0,
+            "offset_sec": 82.0,
+            "lane_id": 82,
+            "static_similarity": 0.690262,
+            "dynamic_similarity": 0.558308,
+            "combined_similarity": 0.620789,
+            "constituent_matches": 1
+          },
+          {
+            "query_start_sec": 237.0,
+            "query_end_sec": 239.0,
+            "candidate_start_sec": 265.0,
+            "candidate_end_sec": 267.0,
+            "duration_sec": 2.0,
+            "offset_sec": 28.0,
+            "lane_id": 28,
+            "static_similarity": 0.596158,
+            "dynamic_similarity": 0.634108,
+            "combined_similarity": 0.61484,
+            "constituent_matches": 1
+          }
+        ]
+      }
+    ]
+  },
+  "timing": {
+    "ingest_sec": 2897.3521,
+    "query_processing_sec": 139.7889,
+    "level1_sec": 2.1104,
+    "level2_sec": 17.6538,
+    "total_sec": 3155.9592
+  },
+  "library_stats": {
+    "n_tracks": 13,
+    "n_segments": 3056,
+    "n_non_silent_segments": 3001,
+    "n_indexed_hashes": 3943537,
+    "n_dynamic_embeddings": 3001,
+    "n_vibe_descriptors": 13,
+    "total_duration_sec": 3074.9475736961454,
+    "total_duration_hours": 0.8541521038044848
+  },
+  "ingest_log": [
+    {
+      "index": 0,
+      "role": "query",
+      "file_name": "Kendrick Lamar - Die Hard ft. Blxst & Amanda Reifer (Official Audio).mp3",
+      "track_id": "972236f2-a173-4d04-9abb-d94045da2222",
+      "duration_sec": 239.096,
+      "n_segments": 238
+    },
+    {
+      "index": 1,
+      "role": "candidate",
+      "file_name": "Ambarsariya Fukrey Song By Sona Mohapatra  Pulkit Samrat, Priya Anand.mp3",
+      "track_id": "c48da44f-6b0c-4520-a384-598bd60fef95",
+      "duration_sec": 148.376,
+      "n_segments": 147
+    },
+    {
+      "index": 2,
+      "role": "candidate",
+      "file_name": "Beyonc\u00e9 - Crazy In Love ft. JAY Z.mp3",
+      "track_id": "64ce0427-0730-4186-86ff-fe468ab3d109",
+      "duration_sec": 236.797,
+      "n_segments": 235
+    },
+    {
+      "index": 3,
+      "role": "candidate",
+      "file_name": "Kendrick Lamar - Father Time ft. Sampha (Official Audio).mp3",
+      "track_id": "2c87e3cc-2925-451c-864c-b1d0fc93bedc",
+      "duration_sec": 222.517,
+      "n_segments": 221
+    },
+    {
+      "index": 4,
+      "role": "candidate",
+      "file_name": "Kendrick Lamar - We Cry Together ft. Taylour Paige (Official Audio).mp3",
+      "track_id": "9d8605c1-ad80-4971-b1cb-f9235ca2a200",
+      "duration_sec": 341.357,
+      "n_segments": 340
+    },
+    {
+      "index": 5,
+      "role": "candidate",
+      "file_name": "Kendrick Lamar - luther (Official Audio).mp3",
+      "track_id": "1d696187-a439-4a17-bd66-9ea105dcd002",
+      "duration_sec": 177.656,
+      "n_segments": 176
+    },
+    {
+      "index": 6,
+      "role": "candidate",
+      "file_name": "Magdalena Bay - Secrets (Your Fire) (Official Video).mp3",
+      "track_id": "8732baad-119d-40af-b289-0571c8314c55",
+      "duration_sec": 248.802,
+      "n_segments": 247
+    },
+    {
+      "index": 7,
+      "role": "candidate",
+      "file_name": "Playboi Carti - COCAINE NOSE (Official Audio).mp3",
+      "track_id": "ca012f83-84fa-4fca-961e-f36a3bf9f08a",
+      "duration_sec": 151.208,
+      "n_segments": 150
+    },
+    {
+      "index": 8,
+      "role": "candidate",
+      "file_name": "Remember the Rain.mp3",
+      "track_id": "5731f134-254e-4120-bce7-e1ce0e426b4d",
+      "duration_sec": 280.066,
+      "n_segments": 279
+    },
+    {
+      "index": 9,
+      "role": "candidate",
+      "file_name": "Sakhi  Pachchadanamey song.mp3",
+      "track_id": "01c5a75a-e9cf-4919-bf29-121842e4187a",
+      "duration_sec": 361.883,
+      "n_segments": 360
+    },
+    {
+      "index": 10,
+      "role": "candidate",
+      "file_name": "Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.mp3",
+      "track_id": "229a8b9c-68d2-412a-8bfa-290e119ef113",
+      "duration_sec": 218.21,
+      "n_segments": 217
+    },
+    {
+      "index": 11,
+      "role": "candidate",
+      "file_name": "Tyler, The Creator - See You Again (Audio) ft. Kali Uchis.mp3",
+      "track_id": "ef4f4964-1776-48dd-a6cd-a7d47a293e0e",
+      "duration_sec": 180.465,
+      "n_segments": 179
+    },
+    {
+      "index": 12,
+      "role": "candidate",
+      "file_name": "u.mp3",
+      "track_id": "a065ea05-b680-4631-9529-76c1c9ef3882",
+      "duration_sec": 268.516,
+      "n_segments": 267
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "metadata": {
+    "song_a": {
+      "path": "/Users/pranavnair/Desktop/Test Songs/Test 2 - same song/infinity (888).mp3",
+      "duration_sec": 176.591,
+      "sample_rate": 22050,
+      "n_frames": 7606,
+      "detected_tempo_bpm": 86.13,
+      "n_onsets": 543
+    },
+    "song_b": {
+      "path": "/Users/pranavnair/Desktop/Test Songs/Test 2 - same song/infinity (888) copy.mp3",
+      "duration_sec": 176.591,
+      "sample_rate": 22050,
+      "n_frames": 7606,
+      "detected_tempo_bpm": 86.13,
+      "n_onsets": 543
+    },
+    "analysis_parameters": {
+      "target_sample_rate": 22050,
+      "hop_length": 512,
+      "n_fft": 2048,
+      "n_mfcc": 13,
+      "segment_window_sizes_sec": [
+        2.0,
+        4.0,
+        8.0
+      ],
+      "segment_hop_ratio": 0.5,
+      "similarity_threshold": 0.7,
+      "silence_threshold_db_config": -60.0,
+      "merge_gap_tolerance_sec": 1.0,
+      "merge_offset_tolerance_sec": 2.0,
+      "min_match_duration_sec": 1.5,
+      "category_weights": {
+        "pitch": 0.3,
+        "time": 0.2,
+        "loudness": 0.15,
+        "timbre": 0.35
+      }
+    }
+  },
+  "full_song_similarity": {
+    "overall": 1.0,
+    "pitch": 1.0,
+    "time": 1.0,
+    "loudness": 1.0,
+    "timbre": 1.0
+  },
+  "full_song_features": {
+    "song_a": {
+      "pitch": {
+        "chroma_mean": [
+          0.445568,
+          0.393062,
+          0.297626,
+          0.342462,
+          0.390118,
+          0.477048,
+          0.407841,
+          0.360586,
+          0.360269,
+          0.356934,
+          0.393604,
+          0.393815
+        ],
+        "chroma_std": [
+          0.34453,
+          0.312467,
+          0.245714,
+          0.275971,
+          0.318959,
+          0.352469,
+          0.30227,
+          0.278292,
+          0.307015,
+          0.297191,
+          0.33444,
+          0.32231
+        ]
+      },
+      "time": {
+        "tempo_bpm": 86.13,
+        "onset_rate_per_sec": 3.0746,
+        "rhythm_fingerprint": [
+          1.0,
+          0.393774,
+          0.433583,
+          0.423207,
+          0.439199,
+          0.419246,
+          0.395872,
+          0.465781,
+          0.4431,
+          0.430638,
+          0.418249,
+          0.437493,
+          0.436425,
+          0.528499,
+          0.393709,
+          0.418592,
+          0.432404,
+          0.433557,
+          0.418055,
+          0.433303
+        ]
+      },
+      "loudness": {
+        "rms_mean": 0.15920006,
+        "rms_std": 0.10331266,
+        "dynamic_range": 0.4091166,
+        "energy_envelope": [
+          0.000122,
+          0.039143,
+          0.014377,
+          0.275399,
+          0.333086,
+          0.256488,
+          0.23266,
+          0.085617,
+          0.125167,
+          0.097276,
+          0.156714,
+          0.235959,
+          0.027759,
+          0.070089,
+          0.104126,
+          0.340467,
+          0.234689,
+          0.212606,
+          0.022444,
+          1.1e-05
+        ]
+      },
+      "timbre": {
+        "spectral_centroid_mean": 1814.6232,
+        "spectral_centroid_std": 977.5352,
+        "spectral_bandwidth_mean": 2152.4437,
+        "spectral_bandwidth_std": 608.6219,
+        "spectral_flatness_mean": 0.010671,
+        "spectral_flatness_std": 0.02487602,
+        "mfcc_mean": [
+          -169.876617,
+          107.969734,
+          11.011677,
+          24.88905,
+          2.982476,
+          2.100877,
+          -0.469775,
+          4.85557,
+          -8.086173,
+          5.676767,
+          -1.181329,
+          1.046397,
+          -0.161309
+        ],
+        "mfcc_std": [
+          114.034966,
+          40.743881,
+          34.485882,
+          22.03377,
+          18.591164,
+          18.709656,
+          14.636683,
+          13.507862,
+          14.715026,
+          13.341239,
+          11.429161,
+          11.447151,
+          10.686008
+        ]
+      }
+    },
+    "song_b": {
+      "pitch": {
+        "chroma_mean": [
+          0.445568,
+          0.393062,
+          0.297626,
+          0.342462,
+          0.390118,
+          0.477048,
+          0.407841,
+          0.360586,
+          0.360269,
+          0.356934,
+          0.393604,
+          0.393815
+        ],
+        "chroma_std": [
+          0.34453,
+          0.312467,
+          0.245714,
+          0.275971,
+          0.318959,
+          0.352469,
+          0.30227,
+          0.278292,
+          0.307015,
+          0.297191,
+          0.33444,
+          0.32231
+        ]
+      },
+      "time": {
+        "tempo_bpm": 86.13,
+        "onset_rate_per_sec": 3.0746,
+        "rhythm_fingerprint": [
+          1.0,
+          0.393774,
+          0.433583,
+          0.423207,
+          0.439199,
+          0.419246,
+          0.395872,
+          0.465781,
+          0.4431,
+          0.430638,
+          0.418249,
+          0.437493,
+          0.436425,
+          0.528499,
+          0.393709,
+          0.418592,
+          0.432404,
+          0.433557,
+          0.418055,
+          0.433303
+        ]
+      },
+      "loudness": {
+        "rms_mean": 0.15920006,
+        "rms_std": 0.10331266,
+        "dynamic_range": 0.4091166,
+        "energy_envelope": [
+          0.000122,
+          0.039143,
+          0.014377,
+          0.275399,
+          0.333086,
+          0.256488,
+          0.23266,
+          0.085617,
+          0.125167,
+          0.097276,
+          0.156714,
+          0.235959,
+          0.027759,
+          0.070089,
+          0.104126,
+          0.340467,
+          0.234689,
+          0.212606,
+          0.022444,
+          1.1e-05
+        ]
+      },
+      "timbre": {
+        "spectral_centroid_mean": 1814.6232,
+        "spectral_centroid_std": 977.5352,
+        "spectral_bandwidth_mean": 2152.4437,
+        "spectral_bandwidth_std": 608.6219,
+        "spectral_flatness_mean": 0.010671,
+        "spectral_flatness_std": 0.02487602,
+        "mfcc_mean": [
+          -169.876617,
+          107.969734,
+          11.011677,
+          24.88905,
+          2.982476,
+          2.100877,
+          -0.469775,
+          4.85557,
+          -8.086173,
+          5.676767,
+          -1.181329,
+          1.046397,
+          -0.161309
+        ],
+        "mfcc_std": [
+          114.034966,
+          40.743881,
+          34.485882,
+          22.03377,
+          18.591164,
+          18.709656,
+          14.636683,
+          13.507862,
+          14.715026,
+          13.341239,
+          11.429161,
+          11.447151,
+          10.686008
+        ]
+      }
+    }
+  },
+  "segment_matches": [
+    {
+      "song_a_start_sec": 0.0,
+      "song_a_end_sec": 175.729,
+      "song_b_start_sec": 0.0,
+      "song_b_end_sec": 175.729,
+      "duration_a_sec": 175.729,
+      "duration_b_sec": 175.729,
+      "duration_sec": 175.729,
+      "similarity": {
+        "overall": 0.868996,
+        "pitch": 0.936334,
+        "time": 0.823138,
+        "loudness": 0.698395,
+        "timbre": 0.910598
+      },
+      "constituent_raw_matches": 37974,
+      "rank": 1
+    }
+  ],
+  "debug": {
+    "silence_threshold_linear": 0.01493998,
+    "silence_threshold_db_actual": -36.51,
+    "total_segments_a": 298,
+    "total_segments_b": 298,
+    "silent_segments_excluded_a": 7,
+    "silent_segments_excluded_b": 7,
+    "total_pairwise_comparisons": 37974,
+    "raw_matches_above_threshold": 37974,
+    "matches_after_merge": 1,
+    "per_window_details": [
+      {
+        "window_sec": 2.0,
+        "segments_a": 170,
+        "segments_b": 170,
+        "comparisons": 28900,
+        "matches": 28900
+      },
+      {
+        "window_sec": 4.0,
+        "segments_a": 85,
+        "segments_b": 85,
+        "comparisons": 7225,
+        "matches": 7225
+      },
+      {
+        "window_sec": 8.0,
+        "segments_a": 43,
+        "segments_b": 43,
+        "comparisons": 1849,
+        "matches": 1849
+      }
+    ],
+    "processing_notes": [
+      "Loading song A: /Users/pranavnair/Desktop/Test Songs/Test 2 - same song/infinity (888).mp3",
+      "Song A loaded: 176.59 s, 22050 Hz, 3893831 samples",
+      "Loading song B: /Users/pranavnair/Desktop/Test Songs/Test 2 - same song/infinity (888) copy.mp3",
+      "Song B loaded: 176.59 s, 22050 Hz, 3893831 samples",
+      "Computing frame-level features for song A...",
+      "Song A frames: 7606, tempo: 86.1 BPM, onsets: 543",
+      "Computing frame-level features for song B...",
+      "Song B frames: 7606, tempo: 86.1 BPM, onsets: 543",
+      "Aggregating full-song features and computing similarity...",
+      "Full-song overall similarity: 1.0000",
+      "Auto-derived silence threshold: 0.014940 linear (-36.5 dB)",
+      "Starting segment matching across window sizes [2.0, 4.0, 8.0] ...",
+      "Raw matches above threshold (0.7): 37974",
+      "Matches after merging: 1"
+    ]
+  }
+}

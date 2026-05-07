@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Test artifacts (large local-only DBs and result fixtures)
+*.db
+*.sqlite
+*.sqlite3
+
+# Claude Code / Superpowers
+.claude/
+.superpowers/

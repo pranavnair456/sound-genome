@@ -1,0 +1,368 @@
+{
+  "metadata": {
+    "song_a": {
+      "path": "/Users/pranavnair/Desktop/Test Songs/Test 1 - xxx/Bill Evans Trio featuring Stan Getz - The Peacocks.mp3",
+      "duration_sec": 441.04,
+      "sample_rate": 22050,
+      "n_frames": 18995,
+      "detected_tempo_bpm": 152.0,
+      "n_onsets": 395
+    },
+    "song_b": {
+      "path": "/Users/pranavnair/Desktop/Test Songs/Test 1 - xxx/infinity (888).mp3",
+      "duration_sec": 176.591,
+      "sample_rate": 22050,
+      "n_frames": 7606,
+      "detected_tempo_bpm": 86.13,
+      "n_onsets": 543
+    },
+    "analysis_parameters": {
+      "target_sample_rate": 22050,
+      "hop_length": 512,
+      "n_fft": 2048,
+      "n_mfcc": 13,
+      "segment_window_sizes_sec": [
+        2.0,
+        4.0,
+        8.0
+      ],
+      "segment_hop_ratio": 0.5,
+      "similarity_threshold": 0.7,
+      "silence_threshold_db_config": -60.0,
+      "merge_gap_tolerance_sec": 1.0,
+      "merge_offset_tolerance_sec": 2.0,
+      "min_match_duration_sec": 1.5,
+      "category_weights": {
+        "pitch": 0.3,
+        "time": 0.2,
+        "loudness": 0.15,
+        "timbre": 0.35
+      }
+    }
+  },
+  "full_song_similarity": {
+    "overall": 0.85488,
+    "pitch": 0.982543,
+    "time": 0.743204,
+    "loudness": 0.713692,
+    "timbre": 0.869778
+  },
+  "full_song_features": {
+    "song_a": {
+      "pitch": {
+        "chroma_mean": [
+          0.31814,
+          0.400949,
+          0.237734,
+          0.285091,
+          0.212294,
+          0.398369,
+          0.25731,
+          0.226121,
+          0.300907,
+          0.233494,
+          0.236948,
+          0.197107
+        ],
+        "chroma_std": [
+          0.327894,
+          0.36362,
+          0.24898,
+          0.353154,
+          0.219992,
+          0.386698,
+          0.272044,
+          0.288965,
+          0.345664,
+          0.272144,
+          0.30152,
+          0.250643
+        ]
+      },
+      "time": {
+        "tempo_bpm": 152.0,
+        "onset_rate_per_sec": 0.8956,
+        "rhythm_fingerprint": [
+          1.0,
+          0.592645,
+          0.596603,
+          0.591896,
+          0.600833,
+          0.581919,
+          0.591096,
+          0.598669,
+          0.588315,
+          0.57943,
+          0.578767,
+          0.58774,
+          0.583596,
+          0.58247,
+          0.593237,
+          0.589677,
+          0.578564,
+          0.570735,
+          0.581099,
+          0.577287
+        ]
+      },
+      "loudness": {
+        "rms_mean": 0.10647834,
+        "rms_std": 0.06361494,
+        "dynamic_range": 0.38253504,
+        "energy_envelope": [
+          0.0,
+          0.119528,
+          0.13359,
+          0.099564,
+          0.062479,
+          0.045025,
+          0.190483,
+          0.062777,
+          0.10489,
+          0.05135,
+          0.259251,
+          0.064051,
+          0.073862,
+          0.075134,
+          0.042304,
+          0.028316,
+          0.137044,
+          0.092923,
+          0.173952,
+          1e-06
+        ]
+      },
+      "timbre": {
+        "spectral_centroid_mean": 980.1094,
+        "spectral_centroid_std": 1004.0807,
+        "spectral_bandwidth_mean": 1069.6355,
+        "spectral_bandwidth_std": 383.4859,
+        "spectral_flatness_mean": 0.00471999,
+        "spectral_flatness_std": 0.02738258,
+        "mfcc_mean": [
+          -257.637268,
+          166.664185,
+          4.240835,
+          10.452131,
+          2.15606,
+          -4.911879,
+          -5.877455,
+          -6.851698,
+          -9.543386,
+          -6.23784,
+          -8.082846,
+          -10.530134,
+          -6.500411
+        ],
+        "mfcc_std": [
+          86.816658,
+          40.333725,
+          35.433704,
+          18.593414,
+          11.330722,
+          10.672073,
+          8.42128,
+          7.052194,
+          7.770276,
+          7.199649,
+          7.432543,
+          9.12358,
+          9.507203
+        ]
+      }
+    },
+    "song_b": {
+      "pitch": {
+        "chroma_mean": [
+          0.445568,
+          0.393062,
+          0.297626,
+          0.342462,
+          0.390118,
+          0.477048,
+          0.407841,
+          0.360586,
+          0.360269,
+          0.356934,
+          0.393604,
+          0.393815
+        ],
+        "chroma_std": [
+          0.34453,
+          0.312467,
+          0.245714,
+          0.275971,
+          0.318959,
+          0.352469,
+          0.30227,
+          0.278292,
+          0.307015,
+          0.297191,
+          0.33444,
+          0.32231
+        ]
+      },
+      "time": {
+        "tempo_bpm": 86.13,
+        "onset_rate_per_sec": 3.0746,
+        "rhythm_fingerprint": [
+          1.0,
+          0.393774,
+          0.433583,
+          0.423207,
+          0.439199,
+          0.419246,
+          0.395872,
+          0.465781,
+          0.4431,
+          0.430638,
+          0.418249,
+          0.437493,
+          0.436425,
+          0.528499,
+          0.393709,
+          0.418592,
+          0.432404,
+          0.433557,
+          0.418055,
+          0.433303
+        ]
+      },
+      "loudness": {
+        "rms_mean": 0.15920006,
+        "rms_std": 0.10331266,
+        "dynamic_range": 0.4091166,
+        "energy_envelope": [
+          0.000122,
+          0.039143,
+          0.014377,
+          0.275399,
+          0.333086,
+          0.256488,
+          0.23266,
+          0.085617,
+          0.125167,
+          0.097276,
+          0.156714,
+          0.235959,
+          0.027759,
+          0.070089,
+          0.104126,
+          0.340467,
+          0.234689,
+          0.212606,
+          0.022444,
+          1.1e-05
+        ]
+      },
+      "timbre": {
+        "spectral_centroid_mean": 1814.6232,
+        "spectral_centroid_std": 977.5352,
+        "spectral_bandwidth_mean": 2152.4437,
+        "spectral_bandwidth_std": 608.6219,
+        "spectral_flatness_mean": 0.010671,
+        "spectral_flatness_std": 0.02487602,
+        "mfcc_mean": [
+          -169.876617,
+          107.969734,
+          11.011677,
+          24.88905,
+          2.982476,
+          2.100877,
+          -0.469775,
+          4.85557,
+          -8.086173,
+          5.676767,
+          -1.181329,
+          1.046397,
+          -0.161309
+        ],
+        "mfcc_std": [
+          114.034966,
+          40.743881,
+          34.485882,
+          22.03377,
+          18.591164,
+          18.709656,
+          14.636683,
+          13.507862,
+          14.715026,
+          13.341239,
+          11.429161,
+          11.447151,
+          10.686008
+        ]
+      }
+    }
+  },
+  "segment_matches": [
+    {
+      "song_a_start_sec": 0.0,
+      "song_a_end_sec": 435.328,
+      "song_b_start_sec": 0.0,
+      "song_b_end_sec": 175.729,
+      "duration_a_sec": 435.328,
+      "duration_b_sec": 175.729,
+      "duration_sec": 305.528,
+      "similarity": {
+        "overall": 0.774212,
+        "pitch": 0.832841,
+        "time": 0.712446,
+        "loudness": 0.669533,
+        "timbre": 0.804115
+      },
+      "constituent_raw_matches": 86542,
+      "rank": 1
+    }
+  ],
+  "debug": {
+    "silence_threshold_linear": 0.01784225,
+    "silence_threshold_db_actual": -34.97,
+    "total_segments_a": 755,
+    "total_segments_b": 296,
+    "silent_segments_excluded_a": 13,
+    "silent_segments_excluded_b": 9,
+    "total_pairwise_comparisons": 95627,
+    "raw_matches_above_threshold": 86542,
+    "matches_after_merge": 1,
+    "per_window_details": [
+      {
+        "window_sec": 2.0,
+        "segments_a": 431,
+        "segments_b": 169,
+        "comparisons": 72839,
+        "matches": 64559
+      },
+      {
+        "window_sec": 4.0,
+        "segments_a": 216,
+        "segments_b": 84,
+        "comparisons": 18144,
+        "matches": 17432
+      },
+      {
+        "window_sec": 8.0,
+        "segments_a": 108,
+        "segments_b": 43,
+        "comparisons": 4644,
+        "matches": 4551
+      }
+    ],
+    "processing_notes": [
+      "Loading song A: /Users/pranavnair/Desktop/Test Songs/Test 1 - xxx/Bill Evans Trio featuring Stan Getz - The Peacocks.mp3",
+      "Song A loaded: 441.04 s, 22050 Hz, 9724928 samples",
+      "Loading song B: /Users/pranavnair/Desktop/Test Songs/Test 1 - xxx/infinity (888).mp3",
+      "Song B loaded: 176.59 s, 22050 Hz, 3893831 samples",
+      "Computing frame-level features for song A...",
+      "Song A frames: 18995, tempo: 152.0 BPM, onsets: 395",
+      "Computing frame-level features for song B...",
+      "Song B frames: 7606, tempo: 86.1 BPM, onsets: 543",
+      "Aggregating full-song features and computing similarity...",
+      "Full-song overall similarity: 0.8549",
+      "Auto-derived silence threshold: 0.017842 linear (-35.0 dB)",
+      "Starting segment matching across window sizes [2.0, 4.0, 8.0] ...",
+      "Raw matches above threshold (0.7): 86542",
+      "Matches after merging: 1"
+    ]
+  }
+}
